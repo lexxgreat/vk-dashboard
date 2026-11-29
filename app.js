@@ -250,6 +250,44 @@ function sum(vals) {
   return defined.length ? defined.reduce(function (s, v) { return s + v; }, 0) : null;
 }
 
+// ---------- дельты сообщений группы ----------
+
+// писавшие в группе за день; null — данных за день ещё не было (до msgDailyFrom).
+// Дня нет в истории (в пределах окна скана) = писавших не было, 0.
+function msgWritersOn(cab, iso) {
+  if (!cab || !cab.msgDaily || !iso) return null;
+  if (cab.msgDailyFrom && iso < cab.msgDailyFrom) return null;
+  return cab.msgDaily[iso] || 0;
+}
+
+// «вчера минус позавчера» по кабинету: { d, prev } | null (нет данных за один из дней)
+function msgYestDelta(cab, data) {
+  if (!data || cab.messagesSource !== "group") return null;
+  var y = msgWritersOn(cab, data.yesterday);
+  var b = msgWritersOn(cab, data.dayBefore);
+  if (y == null || b == null) return null;
+  return { d: y - b, prev: b };
+}
+
+// сумма писавших за окно [from..to]; null — окно выходит за начало данных группы
+function msgWritersInWindow(cab, from, to) {
+  if (!cab || !from || !to || from > to) return null;
+  var total = 0;
+  for (var iso = from; iso <= to; iso = isoShift(iso, 1)) {
+    var v = msgWritersOn(cab, iso);
+    if (v == null) return null;
+    total += v;
+  }
+  return total;
+}
+
+// бейдж дельты: +12 / −8 / ±0 (рост / падение / без изменений), title — пояснение
+function deltaBadge(d, title) {
+  var cls = d > 0 ? "up" : d < 0 ? "down" : "same";
+  var sign = d > 0 ? "+" : d < 0 ? "−" : "±";
+  return '<span class="delta ' + cls + '" title="' + esc(title) + '">' + sign + Math.abs(d) + "</span>";
+}
+
 // ---------- шапка и сводка ----------
 
 function renderHeader(data) {
@@ -286,6 +324,15 @@ function renderTotals(data) {
   });
   var cpc2 = hasSpend2 && clicks2 > 0 ? spend2 / clicks2 : null;
 
+  // суммарная дельта сообщений «вчера к позавчера» по группам с данными за оба дня
+  var msgDeltaSum = null, msgPrevSum = 0;
+  rows.forEach(function (c) {
+    var dm = msgYestDelta(c, data);
+    if (!dm) return;
+    msgDeltaSum = (msgDeltaSum || 0) + dm.d;
+    msgPrevSum += dm.prev;
+  });
+
   var items = [
     { label: "Общий остаток", value: fmtMoneyPrecise(t.balanceTotal), muted: false },
     { label: "Реальные деньги", value: fmtMoneyPrecise(t.balanceReal), muted: false },
@@ -294,7 +341,12 @@ function renderTotals(data) {
     { label: "Расход за " + fmtDateLong(data.dayBefore), value: fmtMoneyPrecise(t.spendDayBefore), muted: false },
     { label: "Ср. цена клика (2 дня)", value: fmtCpc(cpc2), muted: false },
     { label: "Расход за 30 дней", value: fmtMoney(t.spendMonth), muted: true },
-    { label: "Сообщений в группе (вчера)", value: t.messagesYesterday != null ? String(t.messagesYesterday) : "—", muted: false },
+    {
+      label: "Сообщений в группе (вчера)",
+      value: t.messagesYesterday != null ? String(t.messagesYesterday) : "—",
+      muted: false,
+      deltaHtml: msgDeltaSum != null ? deltaBadge(msgDeltaSum, "позавчера писали " + msgPrevSum + " чел.") : null,
+    },
     { label: "Сообщений в группе (30 дн.)", value: t.messagesMonth != null ? String(t.messagesMonth) : "—", muted: false },
   ];
   var tiles = document.getElementById("totals-tiles");
@@ -303,7 +355,7 @@ function renderTotals(data) {
     tiles.appendChild(el(
       '<div class="tile' + (it.muted ? " muted" : "") + '">' +
       '<div class="label">' + esc(it.label) + '</div>' +
-      '<div class="value">' + esc(it.value) + "</div></div>"
+      '<div class="value">' + esc(it.value) + (it.deltaHtml ? " " + it.deltaHtml : "") + "</div></div>"
     ));
   });
 }
@@ -378,9 +430,11 @@ function renderTable(data) {
     else realCell = "<span>" + esc(fmtMoneyPrecise(cab.balanceReal)) + "</span>";
 
     // Сообщений в группе: показываем только у клиентов с подключённой группой;
-    // при проблемах с токеном кабинета сообщения всё равно доступны
+    // при проблемах с токеном кабинета сообщения всё равно доступны.
+    // Рядом с числом — дельта к позавчера.
+    var dm = msgYestDelta(cab, data);
     var msgYestCell = cab.messagesSource === "group"
-      ? intCell(cab.messagesYesterday)
+      ? intCell(cab.messagesYesterday) + (dm ? " " + deltaBadge(dm.d, "позавчера писали " + dm.prev + " чел.") : "")
       : cab.status !== "ok"
         ? statusBadge(cab.status, cab.statusNote)
         : intCell(null);
@@ -670,11 +724,32 @@ function renderMsgDyn(cab, box) {
       "</tr>"
     );
   }).join("");
+  // сравнение с предыдущим аналогичным периодом: той же длины, сразу до выбранного.
+  // Окно считаем по фактической серии (она обрезана по msgDailyFrom — с какого дня есть данные)
+  var nDays = mseries.length;
+  var prevFrom = isoShift(mseries[0].date, -nDays);
+  var prevTo = isoShift(mseries[0].date, -1);
+  var prevTotal = msgWritersInWindow(cab, prevFrom, prevTo);
+  var deltaHtml = "";
+  var cmpNote = "";
+  if (prevTotal == null) {
+    cmpNote = " · нет данных за предыдущий период для сравнения";
+  } else {
+    var prevLabelDative = PERIOD.mode === "custom"
+      ? "периоду " + fmtDateShort(prevFrom) + "–" + fmtDateShort(prevTo)
+      : "предыдущим " + nDays + " дням";
+    var prevLabelAbout = PERIOD.mode === "custom"
+      ? "период " + fmtDateShort(prevFrom) + "–" + fmtDateShort(prevTo)
+      : "предыдущие " + nDays + " дней";
+    deltaHtml = " " + deltaBadge(mTotal - prevTotal, "за " + prevLabelAbout + " писали " + prevTotal + " чел.");
+    cmpNote = " · к " + prevLabelDative + " было " + prevTotal;
+  }
+
   var mTotalLabel = PERIOD.mode === "custom" ? "Итого за период" : "Итого за " + PERIOD.mode + " дней";
   var mTotalRow =
     '<tr class="total-row">' +
     "<td>" + esc(mTotalLabel) + "</td>" +
-    '<td class="cell-int">' + esc(String(mTotal)) + ' <span class="cpc-note">' + esc(pluralWriters(mTotal) + " писали") + "</span></td>" +
+    '<td class="cell-int">' + esc(String(mTotal)) + deltaHtml + ' <span class="cpc-note">' + esc(pluralWriters(mTotal) + " писали" + cmpNote) + "</span></td>" +
     "</tr>";
   box.appendChild(el(
     '<div class="clicks-table-wrap"><table class="clicks-table msgs-table"><thead><tr>' +
@@ -719,7 +794,13 @@ function openModal(cab) {
     { label: "Расход за 30 дней", value: cab.spendMonth != null ? fmtMoney(cab.spendMonth) : "—", muted: true },
   ];
   if (cab.messagesSource === "group") {
-    stats.push({ label: "Писали в группу — вчера", value: cab.messagesYesterday != null ? String(cab.messagesYesterday) + " чел." : "—", strong: true });
+    var dmCard = msgYestDelta(cab, DATA);
+    stats.push({
+      label: "Писали в группу — вчера",
+      value: cab.messagesYesterday != null ? String(cab.messagesYesterday) + " чел." : "—",
+      strong: true,
+      deltaHtml: dmCard ? deltaBadge(dmCard.d, "позавчера писали " + dmCard.prev + " чел.") : null,
+    });
     stats.push({ label: "Писали в группу — за 30 дней", value: cab.messagesMonth != null ? String(cab.messagesMonth) + " чел." : "—", strong: true });
   }
   var grid = el('<div class="cab-stats"></div>');
@@ -727,7 +808,7 @@ function openModal(cab) {
     var cls = "tile" + (s.muted ? " muted" : "");
     var vcls = "value" + (s.low ? " low" : "");
     grid.appendChild(el(
-      '<div class="' + cls + '"><div class="label">' + esc(s.label) + '</div><div class="' + vcls + '">' + esc(s.value) + "</div></div>"
+      '<div class="' + cls + '"><div class="label">' + esc(s.label) + '</div><div class="' + vcls + '">' + esc(s.value) + (s.deltaHtml ? " " + s.deltaHtml : "") + "</div></div>"
     ));
   });
   block.appendChild(grid);
