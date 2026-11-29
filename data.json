@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:58:22.255Z",
+  "generatedAt": "2026-11-29T13:40:23.997Z",
   "today": "2026-11-29",
   "yesterday": "2026-11-28",
   "dayBefore": "2026-11-27",
@@ -10,9 +10,9 @@
       "clientName": "Варвара Бякова",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-11-29T12:57:45.369Z",
-      "balanceTotal": 1041.59,
-      "balanceReal": 1041.57,
+      "lastSyncAt": "2026-11-29T13:39:58.026Z",
+      "balanceTotal": 1030.41,
+      "balanceReal": 1030.39,
       "balanceBonus": 0.02,
       "spendYesterday": 500,
       "spendDayBefore": 470.32,
@@ -116,15 +116,15 @@
         {
           "date": "2026-11-29",
           "clicks": 5,
-          "spend": 463.42,
-          "cpc": 92.684,
+          "spend": 475.72,
+          "cpc": 95.144,
           "isToday": true
         }
       ],
       "clicks7Total": {
         "clicks": 82,
-        "spend": 4725.05,
-        "cpc": 57.62256097560976
+        "spend": 4737.35,
+        "cpc": 57.772560975609764
       },
       "dailyFrom": "2026-05-30",
       "daily": {
@@ -1144,8 +1144,8 @@
         },
         "2026-11-29": {
           "clicks": 5,
-          "spend": 463.42,
-          "shows": 1395,
+          "spend": 475.72,
+          "shows": 1538,
           "goals": 0
         }
       }
@@ -1156,7 +1156,7 @@
       "clientName": "Андрей Мельников",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-11-29T12:57:51.461Z",
+      "lastSyncAt": "2026-11-29T13:40:00.766Z",
       "balanceTotal": 0,
       "balanceReal": 0,
       "balanceBonus": 0,
@@ -1452,7 +1452,7 @@
       "clientName": "В. Шаров",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-11-29T12:57:58.584Z",
+      "lastSyncAt": "2026-11-29T13:40:04.069Z",
       "balanceTotal": 0,
       "balanceReal": 0,
       "balanceBonus": 0,
@@ -2542,7 +2542,7 @@
       "clientName": "В. Шаров",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-11-29T12:58:02.649Z",
+      "lastSyncAt": "2026-11-29T13:40:07.124Z",
       "balanceTotal": 1238.97,
       "balanceReal": 1100.23,
       "balanceBonus": 138.74,
@@ -3526,7 +3526,7 @@
       "clientName": "Адамович",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-11-29T12:58:07.094Z",
+      "lastSyncAt": "2026-11-29T13:40:10.151Z",
       "balanceTotal": 0,
       "balanceReal": 0,
       "balanceBonus": 0,
@@ -4652,7 +4652,7 @@
       "clientName": "Праздник Сказка — Пантюшкина",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-11-29T12:58:10.133Z",
+      "lastSyncAt": "2026-11-29T13:40:13.538Z",
       "balanceTotal": 427.46,
       "balanceReal": 0.01,
       "balanceBonus": 427.45,
@@ -5170,7 +5170,7 @@
       "clientName": "Геннадий Шаров",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-11-29T12:58:13.118Z",
+      "lastSyncAt": "2026-11-29T13:40:16.515Z",
       "balanceTotal": 0,
       "balanceReal": 0,
       "balanceBonus": 0,
@@ -6071,7 +6071,7 @@
       "clientName": "Марина Владимировна — старый кабинет",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-11-29T12:58:18.683Z",
+      "lastSyncAt": "2026-11-29T13:40:20.925Z",
       "balanceTotal": 0,
       "balanceReal": 0,
       "balanceBonus": 0,
@@ -6684,10 +6684,10 @@
       "clientName": "Рыбины",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-11-29T12:58:22.255Z",
-      "balanceTotal": 51062.13,
-      "balanceReal": 23031.07,
-      "balanceBonus": 28031.06,
+      "lastSyncAt": "2026-11-29T13:40:23.996Z",
+      "balanceTotal": 51030.42,
+      "balanceReal": 23015.21,
+      "balanceBonus": 28015.21,
       "spendYesterday": 1000,
       "spendDayBefore": 952.43,
       "spendMonth": 3389.1,
@@ -6736,7 +6736,7 @@
       },
       "msgDailyFrom": "2026-10-23",
       "groupName": "Красная рыба и икра. Спб. Доставка от \"Рыбины\"",
-      "groupMembers": 54717,
+      "groupMembers": 54718,
       "campaignsCount": 17,
       "clicks7": [
         {
@@ -6783,16 +6783,16 @@
         },
         {
           "date": "2026-11-29",
-          "clicks": 43,
-          "spend": 540.89,
-          "cpc": 12.578837209302325,
+          "clicks": 49,
+          "spend": 573.17,
+          "cpc": 11.697346938775512,
           "isToday": true
         }
       ],
       "clicks7Total": {
-        "clicks": 286,
-        "spend": 3929.99,
-        "cpc": 13.741223776223775
+        "clicks": 292,
+        "spend": 3962.27,
+        "cpc": 13.569417808219178
       },
       "dailyFrom": "2026-05-30",
       "daily": {
@@ -6827,11 +6827,75 @@
           "goals": 10
         },
         "2026-11-29": {
-          "clicks": 43,
-          "spend": 540.89,
-          "shows": 5067,
+          "clicks": 49,
+          "spend": 573.17,
+          "shows": 5446,
           "goals": 8
         }
+      }
+    },
+    {
+      "extId": 211795562,
+      "name": "Дом праздника Мурманск",
+      "clientName": "Лукашенко",
+      "status": "ok",
+      "statusNote": "только сообщения группы — рекламного кабинета нет",
+      "lastSyncAt": null,
+      "balanceTotal": null,
+      "balanceReal": null,
+      "balanceBonus": null,
+      "spendYesterday": null,
+      "spendDayBefore": null,
+      "spendMonth": null,
+      "messagesYesterday": 11,
+      "messagesMonth": 403,
+      "messagesSource": "group",
+      "msgDaily": {
+        "2026-11-29": 5,
+        "2026-11-28": 11,
+        "2026-11-27": 16,
+        "2026-11-15": 13,
+        "2026-11-12": 124,
+        "2026-11-25": 13,
+        "2026-11-14": 12,
+        "2026-11-13": 21,
+        "2026-11-26": 17,
+        "2026-11-18": 11,
+        "2026-11-17": 12,
+        "2026-10-30": 8,
+        "2026-10-29": 8,
+        "2026-10-27": 7,
+        "2026-11-23": 7,
+        "2026-11-07": 5,
+        "2026-11-05": 7,
+        "2026-11-19": 10,
+        "2026-11-02": 11,
+        "2026-11-09": 10,
+        "2026-11-08": 8,
+        "2026-11-20": 8,
+        "2026-11-03": 11,
+        "2026-11-11": 10,
+        "2026-11-06": 7,
+        "2026-11-21": 5,
+        "2026-11-22": 5,
+        "2026-11-16": 11,
+        "2026-11-24": 8,
+        "2026-10-28": 7,
+        "2026-10-31": 6,
+        "2026-11-10": 8,
+        "2026-11-04": 5,
+        "2026-11-01": 3,
+        "2026-10-26": 5
+      },
+      "msgDailyFrom": "2026-10-26",
+      "groupName": "Дом праздника | Воздушные шары, подарки Мурманск",
+      "groupMembers": 6815,
+      "campaignsCount": null,
+      "clicks7": [],
+      "clicks7Total": {
+        "clicks": 0,
+        "spend": 0,
+        "cpc": null
       }
     }
   ]
