@@ -436,6 +436,24 @@ td .na { color: var(--muted-2); }
 .msgs-table .total-row .cpc-note { font-size: 11px; color: var(--muted-2); margin-left: 6px; }
 .chart-svg { width: 100%; height: auto; display: block; margin-top: 4px; }
 
+/* бейджи дельт сообщений: «вчера к позавчера» и «период к предыдущему» */
+.delta {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 6px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.6;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.delta.up { color: #15803d; background: #dcfce7; }
+.delta.down { color: #b91c1c; background: #fee2e2; }
+.delta.same { color: #64748b; background: #f1f5f9; }
+.msgs-table .total-row .delta { margin-left: 0; }
+.tile .value .delta { font-size: 12px; font-weight: 600; }
+
 /* ---------- подвал ---------- */
 
 .footnote {
