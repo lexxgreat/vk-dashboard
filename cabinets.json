@@ -75,5 +75,12 @@
     "clientName": "Рыбины",
     "noTokenStatus": "ok",
     "noTokenNote": null
+  },
+  {
+    "extId": 211795562,
+    "name": "Дом праздника Мурманск",
+    "clientName": "Лукашенко",
+    "noTokenStatus": "ok",
+    "noTokenNote": "только сообщения группы — рекламного кабинета нет"
   }
 ]
