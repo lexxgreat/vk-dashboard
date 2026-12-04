@@ -1,6 +1,19 @@
 {
- "updatedAt": "2026-11-18T10:14:22.248Z",
+ "updatedAt": "2026-12-04T16:07:45.189Z",
  "events": [
+  {
+   "ts": "2026-12-04T16:07:39.657Z",
+   "ruleId": "r_mwmgrjg2qoo",
+   "cabinet": 28571374,
+   "group": 164743978,
+   "bannerId": 248674105,
+   "name": "тест8",
+   "spend": 1104.39,
+   "clicks": 44,
+   "cpc": 25.1,
+   "reason": "расход 1104.39 ₽ > 1000 ₽ и цена клика 25.1 ₽ > 25 ₽",
+   "stopped": true
+  },
   {
    "ts": "2026-11-18T10:14:21.023Z",
    "ruleId": "r_mwez1irvrct",
@@ -198,23 +211,14 @@
   }
  ],
  "lastReport": {
-  "ranAt": "2026-11-18T10:14:14.252Z",
+  "ranAt": "2026-12-04T16:07:30.414Z",
   "dryRun": false,
   "rules": [
    {
-    "rule": "r_mweyfry5sdy",
+    "rule": "r_mwmgrjg2qoo",
     "cabinet": 28571374,
     "group": 164743978,
-    "checked": 1,
-    "violations": 0,
-    "stopped": 0,
-    "errors": []
-   },
-   {
-    "rule": "r_mwez1irvrct",
-    "cabinet": 28571374,
-    "group": 164743978,
-    "checked": 1,
+    "checked": 6,
     "violations": 1,
     "stopped": 1,
     "errors": []
