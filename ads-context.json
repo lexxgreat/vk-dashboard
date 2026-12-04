@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-04T11:31:49.128Z",
+ "generatedAt": "2026-12-04T21:05:44.529Z",
  "cabinets": {
   "15545622": {
    "name": "Твои шарики",
    "clientName": "В. Шаров",
-   "balance": 1596.94,
+   "balance": 1314.79,
    "userName": "vkads_332070874@vk",
    "plans": [
     {
@@ -51,7 +51,7 @@
   "15957290": {
    "name": "Геннадий Шаров",
    "clientName": "Геннадий Шаров",
-   "balance": 799.96,
+   "balance": 2588.67,
    "userName": "vkads_205397140@vk",
    "plans": [
     {
@@ -92,13 +92,13 @@
    },
    "limits": {
     "maxActiveBanners": 300,
-    "activeBanners": 6
+    "activeBanners": 2
    }
   },
   "16019221": {
    "name": "Веселая Затея Ижевск",
    "clientName": "Варвара Бякова",
-   "balance": 1798.02,
+   "balance": 2458.5,
    "userName": "vkads_274338778@vk@2849265",
    "plans": [
     {
@@ -243,7 +243,7 @@
   "28475752": {
    "name": "Рыбины СПб",
    "clientName": "Рыбины",
-   "balance": 46151.75,
+   "balance": 45623.85,
    "userName": "vkads_371263571@vk@10150484",
    "plans": [
     {
@@ -290,7 +290,7 @@
   "28571374": {
    "name": "Адамович помор",
    "clientName": "Адамович",
-   "balance": 377.08,
+   "balance": 124.78,
    "userName": "c162da0164@agency_client",
    "plans": [
     {
@@ -331,11 +331,11 @@
    },
    "limits": {
     "maxActiveBanners": 300,
-    "activeBanners": 7
+    "activeBanners": 6
    }
   }
  },
  "errors": [
-  "17323149: ad_plans 17323149: HTTP 401 {\"error\":{\"code\":\"invalid_token\",\"message\":\"Unknown access token\"}}\n"
+  "17323149: ad_plans 17323149: HTTP 401 {\"error\":{\"message\":\"Unknown access token\",\"code\":\"invalid_token\"}}\n"
  ]
 }
