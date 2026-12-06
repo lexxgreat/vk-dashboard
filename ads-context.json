@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-06T01:27:51.933Z",
+ "generatedAt": "2026-12-06T09:11:46.174Z",
  "cabinets": {
   "15545622": {
    "name": "Твои шарики",
    "clientName": "В. Шаров",
-   "balance": 1810.63,
+   "balance": 1663.13,
    "userName": "vkads_332070874@vk",
    "plans": [
     {
@@ -51,7 +51,7 @@
   "15957290": {
    "name": "Геннадий Шаров",
    "clientName": "Геннадий Шаров",
-   "balance": 1989.28,
+   "balance": 1843.09,
    "userName": "vkads_205397140@vk",
    "plans": [
     {
@@ -98,7 +98,7 @@
   "16019221": {
    "name": "Веселая Затея Ижевск",
    "clientName": "Варвара Бякова",
-   "balance": 2142.21,
+   "balance": 2052.89,
    "userName": "vkads_274338778@vk@2849265",
    "plans": [
     {
@@ -133,7 +133,7 @@
   "23685298": {
    "name": "Праздник Сказка",
    "clientName": "Праздник Сказка — Пантюшкина",
-   "balance": 0,
+   "balance": 4999.56,
    "userName": "vkads_152777658@vk",
    "plans": [
     {
@@ -243,7 +243,7 @@
   "28475752": {
    "name": "Рыбины СПб",
    "clientName": "Рыбины",
-   "balance": 44560.03,
+   "balance": 44270.78,
    "userName": "vkads_371263571@vk@10150484",
    "plans": [
     {
@@ -336,6 +336,6 @@
   }
  },
  "errors": [
-  "17323149: ad_plans 17323149: HTTP 401 {\"error\":{\"code\":\"invalid_token\",\"message\":\"Unknown access token\"}}\n"
+  "17323149: ad_plans 17323149: HTTP 401 {\"error\":{\"message\":\"Unknown access token\",\"code\":\"invalid_token\"}}\n"
  ]
 }
