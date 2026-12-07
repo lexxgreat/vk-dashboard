@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-06T17:58:48.516Z",
+ "generatedAt": "2026-12-07T00:17:51.585Z",
  "cabinets": {
   "15545622": {
    "name": "Твои шарики",
    "clientName": "В. Шаров",
-   "balance": 1396.48,
+   "balance": 1286.39,
    "userName": "vkads_332070874@vk",
    "plans": [
     {
@@ -51,7 +51,7 @@
   "15957290": {
    "name": "Геннадий Шаров",
    "clientName": "Геннадий Шаров",
-   "balance": 1593.3,
+   "balance": 1464.69,
    "userName": "vkads_205397140@vk",
    "plans": [
     {
@@ -98,7 +98,7 @@
   "16019221": {
    "name": "Веселая Затея Ижевск",
    "clientName": "Варвара Бякова",
-   "balance": 1903.67,
+   "balance": 1844.7,
    "userName": "vkads_274338778@vk@2849265",
    "plans": [
     {
@@ -133,7 +133,7 @@
   "23685298": {
    "name": "Праздник Сказка",
    "clientName": "Праздник Сказка — Пантюшкина",
-   "balance": 4692.1,
+   "balance": 4584.61,
    "userName": "vkads_152777658@vk",
    "plans": [
     {
@@ -243,7 +243,7 @@
   "28475752": {
    "name": "Рыбины СПб",
    "clientName": "Рыбины",
-   "balance": 43767.26,
+   "balance": 43571.77,
    "userName": "vkads_371263571@vk@10150484",
    "plans": [
     {
@@ -331,7 +331,7 @@
    },
    "limits": {
     "maxActiveBanners": 300,
-    "activeBanners": 6
+    "activeBanners": 5
    }
   }
  },
