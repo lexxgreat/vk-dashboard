@@ -1,20 +1,15 @@
 {
- "generatedAt": "2026-12-08T07:41:22.947Z",
+ "generatedAt": "2026-12-08T21:09:24.501Z",
  "cabinets": {
   "15545622": {
    "name": "Твои шарики",
    "clientName": "В. Шаров",
-   "balance": 1707.34,
+   "balance": 1372.52,
    "userName": "vkads_332070874@vk",
    "plans": [
     {
      "id": 21651458,
      "name": "Товары с просмотром",
-     "status": "active"
-    },
-    {
-     "id": 31782769,
-     "name": "Тест 09",
      "status": "active"
     }
    ],
@@ -25,13 +20,6 @@
      "status": "active",
      "planId": 21651458,
      "packageId": 4004
-    },
-    {
-     "id": 155462856,
-     "name": "Копия ключи фото",
-     "status": "active",
-     "planId": 31782769,
-     "packageId": 3127
     }
    ],
    "defaults": {
@@ -45,13 +33,13 @@
    },
    "limits": {
     "maxActiveBanners": 300,
-    "activeBanners": 3
+    "activeBanners": 1
    }
   },
   "15957290": {
    "name": "Геннадий Шаров",
    "clientName": "Геннадий Шаров",
-   "balance": 809.55,
+   "balance": 472.23,
    "userName": "vkads_205397140@vk",
    "plans": [
     {
@@ -98,7 +86,7 @@
   "16019221": {
    "name": "Веселая Затея Ижевск",
    "clientName": "Варвара Бякова",
-   "balance": 1477.65,
+   "balance": 1261.69,
    "userName": "vkads_274338778@vk@2849265",
    "plans": [
     {
@@ -133,7 +121,7 @@
   "23685298": {
    "name": "Праздник Сказка",
    "clientName": "Праздник Сказка — Пантюшкина",
-   "balance": 4103.21,
+   "balance": 3824.48,
    "userName": "vkads_152777658@vk",
    "plans": [
     {
@@ -243,7 +231,7 @@
   "28475752": {
    "name": "Рыбины СПб",
    "clientName": "Рыбины",
-   "balance": 42349.57,
+   "balance": 41457.71,
    "userName": "vkads_371263571@vk@10150484",
    "plans": [
     {
@@ -271,6 +259,13 @@
      "status": "active",
      "planId": 15869536,
      "packageId": 3127
+    },
+    {
+     "id": 173694987,
+     "name": "Тетс подписчики + интерес",
+     "status": "active",
+     "planId": 15422835,
+     "packageId": 3127
     }
    ],
    "defaults": {
@@ -280,17 +275,17 @@
     "cta": "getPrice",
     "title": "Красная рыба и икра. Спб. Доставка",
     "text": "Мы доставляем свежую дикую рыбу и икру с Дальнего Востока прямо к вашему столу в Санкт-Петербурге.\n\n Мы гарантируем свежесть, вкус и сервис, проверяя каждый продукт перед отправкой.\n\nНапишите нам, чтобы узнать цену.",
-    "basedOnBanners": 20
+    "basedOnBanners": 114
    },
    "limits": {
     "maxActiveBanners": 366,
-    "activeBanners": 3
+    "activeBanners": 55
    }
   },
   "28571374": {
    "name": "Адамович помор",
    "clientName": "Адамович",
-   "balance": 2119.16,
+   "balance": 1864.49,
    "userName": "c162da0164@agency_client",
    "plans": [
     {
@@ -331,11 +326,11 @@
    },
    "limits": {
     "maxActiveBanners": 300,
-    "activeBanners": 4
+    "activeBanners": 2
    }
   }
  },
  "errors": [
-  "17323149: ad_plans 17323149: HTTP 401 {\"error\":{\"message\":\"Unknown access token\",\"code\":\"invalid_token\"}}\n"
+  "17323149: ad_plans 17323149: HTTP 401 {\"error\":{\"code\":\"invalid_token\",\"message\":\"Unknown access token\"}}\n"
  ]
 }
