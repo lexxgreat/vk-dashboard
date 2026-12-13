@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-12T11:28:21.892Z",
+ "generatedAt": "2026-12-13T01:57:33.311Z",
  "cabinets": {
   "15545622": {
    "name": "Твои шарики",
    "clientName": "В. Шаров",
-   "balance": 343.89,
+   "balance": 144.47,
    "userName": "vkads_332070874@vk",
    "plans": [
     {
@@ -86,7 +86,7 @@
   "16019221": {
    "name": "Веселая Затея Ижевск",
    "clientName": "Варвара Бякова",
-   "balance": 1044.95,
+   "balance": 1683.94,
    "userName": "vkads_274338778@vk@2849265",
    "plans": [
     {
@@ -121,7 +121,7 @@
   "23685298": {
    "name": "Праздник Сказка",
    "clientName": "Праздник Сказка — Пантюшкина",
-   "balance": 2449.01,
+   "balance": 2202.08,
    "userName": "vkads_152777658@vk",
    "plans": [
     {
@@ -231,7 +231,7 @@
   "28475752": {
    "name": "Рыбины СПб",
    "clientName": "Рыбины",
-   "balance": 36942.77,
+   "balance": 36166.65,
    "userName": "vkads_371263571@vk@10150484",
    "plans": [
     {
@@ -285,7 +285,7 @@
   "28571374": {
    "name": "Адамович помор",
    "clientName": "Адамович",
-   "balance": 342.06,
+   "balance": 99.22,
    "userName": "c162da0164@agency_client",
    "plans": [
     {
