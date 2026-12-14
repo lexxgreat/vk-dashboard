@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-14T05:41:20.728Z",
+ "generatedAt": "2026-12-14T23:27:37.315Z",
  "cabinets": {
   "15545622": {
    "name": "Твои шарики",
    "clientName": "В. Шаров",
-   "balance": 824.03,
+   "balance": 562.25,
    "userName": "vkads_332070874@vk",
    "plans": [
     {
@@ -39,7 +39,7 @@
   "15957290": {
    "name": "Геннадий Шаров",
    "clientName": "Геннадий Шаров",
-   "balance": 1599.18,
+   "balance": 1249.53,
    "userName": "vkads_205397140@vk",
    "plans": [
     {
@@ -86,7 +86,7 @@
   "16019221": {
    "name": "Веселая Затея Ижевск",
    "clientName": "Варвара Бякова",
-   "balance": 1350.1,
+   "balance": 827.23,
    "userName": "vkads_274338778@vk@2849265",
    "plans": [
     {
@@ -121,7 +121,7 @@
   "23685298": {
    "name": "Праздник Сказка",
    "clientName": "Праздник Сказка — Пантюшкина",
-   "balance": 1766.36,
+   "balance": 1429.93,
    "userName": "vkads_152777658@vk",
    "plans": [
     {
@@ -231,17 +231,12 @@
   "28475752": {
    "name": "Рыбины СПб",
    "clientName": "Рыбины",
-   "balance": 34737.8,
+   "balance": 33526.17,
    "userName": "vkads_371263571@vk@10150484",
    "plans": [
     {
      "id": 15422835,
      "name": "сообщения фото",
-     "status": "active"
-    },
-    {
-     "id": 15869536,
-     "name": "сообщения авто",
      "status": "active"
     }
    ],
@@ -251,13 +246,6 @@
      "name": "подписчики + интерес",
      "status": "active",
      "planId": 15422835,
-     "packageId": 3127
-    },
-    {
-     "id": 125163693,
-     "name": "подписчики + интерес",
-     "status": "active",
-     "planId": 15869536,
      "packageId": 3127
     },
     {
@@ -279,7 +267,7 @@
    },
    "limits": {
     "maxActiveBanners": 366,
-    "activeBanners": 42
+    "activeBanners": 33
    }
   },
   "28571374": {
