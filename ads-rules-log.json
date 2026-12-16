@@ -1,6 +1,19 @@
 {
- "updatedAt": "2026-12-16T06:27:46.328Z",
+ "updatedAt": "2026-12-16T17:28:50.624Z",
  "events": [
+  {
+   "ts": "2026-12-16T17:28:21.472Z",
+   "ruleId": "r_mxonbjmvdro",
+   "cabinet": 28475752,
+   "group": 173694987,
+   "bannerId": 258412329,
+   "name": "Копия 03720261207205020",
+   "spend": 71.47,
+   "clicks": 2,
+   "cpc": 35.74,
+   "reason": "расход 71.47 ₽ > 35 ₽",
+   "stopped": true
+  },
   {
    "ts": "2026-12-16T06:27:22.515Z",
    "ruleId": "r_mxonbjmvdro",
@@ -250,19 +263,19 @@
   }
  ],
  "lastReport": {
-  "ranAt": "2026-12-16T06:26:43.794Z",
+  "ranAt": "2026-12-16T17:27:54.518Z",
   "dryRun": false,
   "rules": [
    {
     "rule": "r_mxonbjmvdro",
     "cabinet": 28475752,
     "group": 173694987,
-    "checked": 30,
-    "violations": 2,
-    "stopped": 2,
+    "checked": 27,
+    "violations": 1,
+    "stopped": 1,
     "errors": []
    }
   ],
-  "stopped": 2
+  "stopped": 1
  }
 }
