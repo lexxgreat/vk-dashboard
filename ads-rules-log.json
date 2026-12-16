@@ -1,6 +1,32 @@
 {
- "updatedAt": "2026-12-15T17:53:33.289Z",
+ "updatedAt": "2026-12-16T06:27:46.328Z",
  "events": [
+  {
+   "ts": "2026-12-16T06:27:22.515Z",
+   "ruleId": "r_mxonbjmvdro",
+   "cabinet": 28475752,
+   "group": 173694987,
+   "bannerId": 258412343,
+   "name": "Копия 00820261207205020",
+   "spend": 106.93,
+   "clicks": 8,
+   "cpc": 13.37,
+   "reason": "расход 106.93 ₽ > 35 ₽",
+   "stopped": true
+  },
+  {
+   "ts": "2026-12-16T06:27:27.628Z",
+   "ruleId": "r_mxonbjmvdro",
+   "cabinet": 28475752,
+   "group": 173694987,
+   "bannerId": 258412345,
+   "name": "Копия 01020261207205020",
+   "spend": 75.41,
+   "clicks": 7,
+   "cpc": 10.77,
+   "reason": "расход 75.41 ₽ > 35 ₽",
+   "stopped": true
+  },
   {
    "ts": "2026-12-15T17:53:28.276Z",
    "ruleId": "r_mxonbjmvdro",
@@ -224,19 +250,19 @@
   }
  ],
  "lastReport": {
-  "ranAt": "2026-12-15T17:52:30.499Z",
+  "ranAt": "2026-12-16T06:26:43.794Z",
   "dryRun": false,
   "rules": [
    {
     "rule": "r_mxonbjmvdro",
     "cabinet": 28475752,
     "group": 173694987,
-    "checked": 31,
-    "violations": 1,
-    "stopped": 1,
+    "checked": 30,
+    "violations": 2,
+    "stopped": 2,
     "errors": []
    }
   ],
-  "stopped": 1
+  "stopped": 2
  }
 }
