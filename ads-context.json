@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T08:55:02.969Z",
+ "generatedAt": "2026-12-17T16:04:14.383Z",
  "cabinets": {
   "15545622": {
    "name": "Твои шарики",
@@ -39,7 +39,7 @@
   "15957290": {
    "name": "Геннадий Шаров",
    "clientName": "Геннадий Шаров",
-   "balance": 255.11,
+   "balance": 136.54,
    "userName": "vkads_205397140@vk",
    "plans": [
     {
@@ -86,7 +86,7 @@
   "16019221": {
    "name": "Веселая Затея Ижевск",
    "clientName": "Варвара Бякова",
-   "balance": 1079.08,
+   "balance": 1693.59,
    "userName": "vkads_274338778@vk@2849265",
    "plans": [
     {
@@ -114,14 +114,14 @@
     "basedOnBanners": 10
    },
    "limits": {
-    "maxActiveBanners": 300,
+    "maxActiveBanners": 304,
     "activeBanners": 1
    }
   },
   "23685298": {
    "name": "Праздник Сказка",
    "clientName": "Праздник Сказка — Пантюшкина",
-   "balance": 511.08,
+   "balance": 370.86,
    "userName": "vkads_152777658@vk",
    "plans": [
     {
@@ -231,12 +231,17 @@
   "28475752": {
    "name": "Рыбины СПб",
    "clientName": "Рыбины",
-   "balance": 30750.06,
+   "balance": 30319.95,
    "userName": "vkads_371263571@vk@10150484",
    "plans": [
     {
      "id": 15422835,
      "name": "сообщения фото",
+     "status": "active"
+    },
+    {
+     "id": 15869536,
+     "name": "сообщения авто",
      "status": "active"
     }
    ],
@@ -246,6 +251,13 @@
      "name": "подписчики + интерес",
      "status": "active",
      "planId": 15422835,
+     "packageId": 3127
+    },
+    {
+     "id": 125163693,
+     "name": "подписчики + интерес",
+     "status": "active",
+     "planId": 15869536,
      "packageId": 3127
     },
     {
@@ -267,13 +279,13 @@
    },
    "limits": {
     "maxActiveBanners": 366,
-    "activeBanners": 26
+    "activeBanners": 35
    }
   },
   "28571374": {
    "name": "Адамович помор",
    "clientName": "Адамович",
-   "balance": 0,
+   "balance": 2498.16,
    "userName": "c162da0164@agency_client",
    "plans": [
     {
@@ -319,6 +331,6 @@
   }
  },
  "errors": [
-  "17323149: ad_plans 17323149: HTTP 401 {\"error\":{\"code\":\"invalid_token\",\"message\":\"Unknown access token\"}}\n"
+  "17323149: ad_plans 17323149: HTTP 401 {\"error\":{\"message\":\"Unknown access token\",\"code\":\"invalid_token\"}}\n"
  ]
 }
