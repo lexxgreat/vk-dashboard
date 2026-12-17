@@ -1,6 +1,58 @@
 {
- "updatedAt": "2026-12-17T08:56:17.319Z",
+ "updatedAt": "2026-12-17T16:05:40.022Z",
  "events": [
+  {
+   "ts": "2026-12-17T16:04:48.418Z",
+   "ruleId": "r_mxonbjmvdro",
+   "cabinet": 28475752,
+   "group": 173694987,
+   "bannerId": 258412311,
+   "name": "Копия икра на нг подписчики + интерес",
+   "spend": 72.03,
+   "clicks": 8,
+   "cpc": 9,
+   "reason": "расход 72.03 ₽ > 35 ₽",
+   "stopped": true
+  },
+  {
+   "ts": "2026-12-17T16:05:16.382Z",
+   "ruleId": "r_mxonbjmvdro",
+   "cabinet": 28475752,
+   "group": 173694987,
+   "bannerId": 258412342,
+   "name": "Копия 00720261207205020",
+   "spend": 106.94,
+   "clicks": 10,
+   "cpc": 10.69,
+   "reason": "расход 106.94 ₽ > 35 ₽",
+   "stopped": true
+  },
+  {
+   "ts": "2026-12-17T16:05:19.594Z",
+   "ruleId": "r_mxonbjmvdro",
+   "cabinet": 28475752,
+   "group": 173694987,
+   "bannerId": 258412345,
+   "name": "Копия 01020261207205020",
+   "spend": 85.72,
+   "clicks": 7,
+   "cpc": 12.25,
+   "reason": "расход 85.72 ₽ > 35 ₽",
+   "stopped": true
+  },
+  {
+   "ts": "2026-12-17T16:05:22.799Z",
+   "ruleId": "r_mxonbjmvdro",
+   "cabinet": 28475752,
+   "group": 173694987,
+   "bannerId": 258412346,
+   "name": "Копия 01120261207205020",
+   "spend": 110.35,
+   "clicks": 15,
+   "cpc": 7.36,
+   "reason": "расход 110.35 ₽ > 35 ₽",
+   "stopped": true
+  },
   {
    "ts": "2026-12-17T08:55:49.257Z",
    "ruleId": "r_mxonbjmvdro",
@@ -302,19 +354,19 @@
   }
  ],
  "lastReport": {
-  "ranAt": "2026-12-17T08:55:19.692Z",
+  "ranAt": "2026-12-17T16:04:45.092Z",
   "dryRun": false,
   "rules": [
    {
     "rule": "r_mxonbjmvdro",
     "cabinet": 28475752,
     "group": 173694987,
-    "checked": 25,
-    "violations": 2,
-    "stopped": 2,
+    "checked": 24,
+    "violations": 4,
+    "stopped": 4,
     "errors": []
    }
   ],
-  "stopped": 2
+  "stopped": 4
  }
 }
