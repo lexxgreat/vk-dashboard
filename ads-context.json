@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T13:31:08.707Z",
+ "generatedAt": "2026-12-20T17:58:37.238Z",
  "cabinets": {
   "15545622": {
    "name": "Твои шарики",
@@ -86,7 +86,7 @@
   "16019221": {
    "name": "Веселая Затея Ижевск",
    "clientName": "Варвара Бякова",
-   "balance": 1615.92,
+   "balance": 1439.15,
    "userName": "vkads_274338778@vk@2849265",
    "plans": [
     {
@@ -231,7 +231,7 @@
   "28475752": {
    "name": "Рыбины СПб",
    "clientName": "Рыбины",
-   "balance": 25955.56,
+   "balance": 25344.06,
    "userName": "vkads_371263571@vk@10150484",
    "plans": [
     {
@@ -279,39 +279,39 @@
    },
    "limits": {
     "maxActiveBanners": 366,
-    "activeBanners": 36
+    "activeBanners": 25
    }
   },
   "28571374": {
    "name": "Адамович помор",
    "clientName": "Адамович",
-   "balance": 1093.11,
+   "balance": 1015.61,
    "userName": "c162da0164@agency_client",
    "plans": [
     {
-     "id": 19509132,
-     "name": "Акции",
+     "id": 19205215,
+     "name": "Товары",
      "status": "active"
     },
     {
-     "id": 38970455,
-     "name": "ИИ ТЕСТ",
+     "id": 19509132,
+     "name": "Акции",
      "status": "active"
     }
    ],
    "groups": [
     {
+     "id": 134234824,
+     "name": "Группа 2026-04-06",
+     "status": "active",
+     "planId": 19205215,
+     "packageId": 4004
+    },
+    {
      "id": 136567619,
      "name": "ключи",
      "status": "active",
      "planId": 19509132,
-     "packageId": 3127
-    },
-    {
-     "id": 164743978,
-     "name": "Архангельск",
-     "status": "active",
-     "planId": 38970455,
      "packageId": 3127
     }
    ],
