@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:32:12.269Z",
+ "generatedAt": "2026-12-21T00:45:59.357Z",
  "cabinets": {
   "15545622": {
    "name": "Твои шарики",
@@ -98,7 +98,7 @@
   "16019221": {
    "name": "Веселая Затея Ижевск",
    "clientName": "Варвара Бякова",
-   "balance": 1349.4,
+   "balance": 1335.86,
    "userName": "vkads_274338778@vk@2849265",
    "plans": [
     {
@@ -255,7 +255,7 @@
   "28475752": {
    "name": "Рыбины СПб",
    "clientName": "Рыбины",
-   "balance": 25019.79,
+   "balance": 24974.51,
    "userName": "vkads_371263571@vk@10150484",
    "plans": [
     {
@@ -309,7 +309,7 @@
   "28571374": {
    "name": "Адамович помор",
    "clientName": "Адамович",
-   "balance": 871.36,
+   "balance": 870.68,
    "userName": "c162da0164@agency_client",
    "plans": [
     {
