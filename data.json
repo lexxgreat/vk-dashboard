@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:39:03.270Z",
+  "generatedAt": "2026-12-25T18:24:21.547Z",
   "today": "2026-12-25",
   "yesterday": "2026-12-24",
   "dayBefore": "2026-12-23",
@@ -8,15 +8,15 @@
       "extId": 16019221,
       "name": "Веселая Затея Ижевск",
       "clientName": "Варвара Бякова",
-      "status": "error",
-      "statusNote": "fetch failed",
-      "lastSyncAt": "2026-12-25T10:37:44.518Z",
-      "balanceTotal": null,
-      "balanceReal": null,
-      "balanceBonus": null,
-      "spendYesterday": null,
-      "spendDayBefore": null,
-      "spendMonth": null,
+      "status": "ok",
+      "statusNote": null,
+      "lastSyncAt": "2026-12-25T18:23:54.681Z",
+      "balanceTotal": 1691.9,
+      "balanceReal": 1691.9,
+      "balanceBonus": 0,
+      "spendYesterday": 601.5,
+      "spendDayBefore": 600.91,
+      "spendMonth": 14298.91,
       "messagesYesterday": 7,
       "messagesMonth": 159,
       "messagesSource": "group",
@@ -66,32 +66,1105 @@
         "2026-12-22": 4,
         "2026-12-23": 9,
         "2026-12-24": 7,
-        "2026-12-25": 5
+        "2026-12-25": 6
       },
       "msgDailyFrom": "2026-11-10",
       "groupName": "«Веселая Затея» Воздушные шары Ижевск",
       "groupMembers": 8068,
-      "campaignsCount": null,
-      "clicks7": [],
+      "campaignsCount": 98,
+      "clicks7": [
+        {
+          "date": "2026-12-19",
+          "clicks": 13,
+          "spend": 600,
+          "cpc": 46.15384615384615,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-20",
+          "clicks": 10,
+          "spend": 600,
+          "cpc": 60,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-21",
+          "clicks": 8,
+          "spend": 601.46,
+          "cpc": 75.1825,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-22",
+          "clicks": 8,
+          "spend": 600.2,
+          "cpc": 75.025,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-23",
+          "clicks": 6,
+          "spend": 600.91,
+          "cpc": 100.15166666666666,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-24",
+          "clicks": 8,
+          "spend": 601.5,
+          "cpc": 75.1875,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-25",
+          "clicks": 7,
+          "spend": 527.31,
+          "cpc": 75.33,
+          "isToday": true
+        }
+      ],
       "clicks7Total": {
-        "clicks": 0,
-        "spend": 0,
-        "cpc": null
+        "clicks": 60,
+        "spend": 4131.38,
+        "cpc": 68.85633333333332
+      },
+      "dailyFrom": "2026-06-25",
+      "daily": {
+        "2026-06-25": {
+          "clicks": 10,
+          "spend": 498.34,
+          "shows": 2933,
+          "goals": 1
+        },
+        "2026-06-26": {
+          "clicks": 13,
+          "spend": 498.88,
+          "shows": 2820,
+          "goals": 0
+        },
+        "2026-06-27": {
+          "clicks": 11,
+          "spend": 500,
+          "shows": 3233,
+          "goals": 2
+        },
+        "2026-06-28": {
+          "clicks": 16,
+          "spend": 498.4,
+          "shows": 4442,
+          "goals": 1
+        },
+        "2026-06-29": {
+          "clicks": 16,
+          "spend": 498.04,
+          "shows": 4133,
+          "goals": 1
+        },
+        "2026-06-30": {
+          "clicks": 10,
+          "spend": 489.91,
+          "shows": 4149,
+          "goals": 0
+        },
+        "2026-07-01": {
+          "clicks": 16,
+          "spend": 500,
+          "shows": 2597,
+          "goals": 2
+        },
+        "2026-07-02": {
+          "clicks": 10,
+          "spend": 495.75,
+          "shows": 4529,
+          "goals": 0
+        },
+        "2026-07-03": {
+          "clicks": 20,
+          "spend": 479.67,
+          "shows": 4219,
+          "goals": 2
+        },
+        "2026-07-04": {
+          "clicks": 12,
+          "spend": 500,
+          "shows": 4099,
+          "goals": 3
+        },
+        "2026-07-05": {
+          "clicks": 20,
+          "spend": 500,
+          "shows": 4268,
+          "goals": 2
+        },
+        "2026-07-06": {
+          "clicks": 9,
+          "spend": 264.73,
+          "shows": 1126,
+          "goals": 1
+        },
+        "2026-07-07": {
+          "clicks": 18,
+          "spend": 690.72,
+          "shows": 5945,
+          "goals": 5
+        },
+        "2026-07-08": {
+          "clicks": 15,
+          "spend": 696.09,
+          "shows": 5415,
+          "goals": 1
+        },
+        "2026-07-09": {
+          "clicks": 17,
+          "spend": 700,
+          "shows": 5365,
+          "goals": 3
+        },
+        "2026-07-10": {
+          "clicks": 14,
+          "spend": 700,
+          "shows": 3178,
+          "goals": 3
+        },
+        "2026-07-11": {
+          "clicks": 23,
+          "spend": 699.51,
+          "shows": 5798,
+          "goals": 4
+        },
+        "2026-07-12": {
+          "clicks": 30,
+          "spend": 695.63,
+          "shows": 6478,
+          "goals": 3
+        },
+        "2026-07-13": {
+          "clicks": 20,
+          "spend": 693.21,
+          "shows": 7162,
+          "goals": 3
+        },
+        "2026-07-14": {
+          "clicks": 17,
+          "spend": 692.82,
+          "shows": 6203,
+          "goals": 2
+        },
+        "2026-07-15": {
+          "clicks": 18,
+          "spend": 696.46,
+          "shows": 3671,
+          "goals": 4
+        },
+        "2026-07-16": {
+          "clicks": 5,
+          "spend": 272.88,
+          "shows": 239,
+          "goals": 0
+        },
+        "2026-07-21": {
+          "clicks": 20,
+          "spend": 512.25,
+          "shows": 4169,
+          "goals": 3
+        },
+        "2026-07-22": {
+          "clicks": 14,
+          "spend": 687.72,
+          "shows": 5444,
+          "goals": 1
+        },
+        "2026-07-23": {
+          "clicks": 13,
+          "spend": 690.87,
+          "shows": 4361,
+          "goals": 2
+        },
+        "2026-07-24": {
+          "clicks": 17,
+          "spend": 700,
+          "shows": 3591,
+          "goals": 3
+        },
+        "2026-07-25": {
+          "clicks": 15,
+          "spend": 700,
+          "shows": 5294,
+          "goals": 2
+        },
+        "2026-07-26": {
+          "clicks": 18,
+          "spend": 700,
+          "shows": 3875,
+          "goals": 2
+        },
+        "2026-07-27": {
+          "clicks": 15,
+          "spend": 694.87,
+          "shows": 4112,
+          "goals": 2
+        },
+        "2026-07-28": {
+          "clicks": 15,
+          "spend": 696.71,
+          "shows": 3524,
+          "goals": 2
+        },
+        "2026-07-29": {
+          "clicks": 15,
+          "spend": 694.34,
+          "shows": 5494,
+          "goals": 2
+        },
+        "2026-07-30": {
+          "clicks": 21,
+          "spend": 694.42,
+          "shows": 6520,
+          "goals": 2
+        },
+        "2026-07-31": {
+          "clicks": 19,
+          "spend": 625.89,
+          "shows": 6359,
+          "goals": 0
+        },
+        "2026-08-01": {
+          "clicks": 22,
+          "spend": 612.82,
+          "shows": 7409,
+          "goals": 3
+        },
+        "2026-08-02": {
+          "clicks": 22,
+          "spend": 677.04,
+          "shows": 7870,
+          "goals": 2
+        },
+        "2026-08-03": {
+          "clicks": 18,
+          "spend": 682.12,
+          "shows": 6165,
+          "goals": 0
+        },
+        "2026-08-04": {
+          "clicks": 20,
+          "spend": 695.23,
+          "shows": 5127,
+          "goals": 2
+        },
+        "2026-08-05": {
+          "clicks": 1,
+          "spend": 11.96,
+          "shows": 154,
+          "goals": 0
+        },
+        "2026-08-08": {
+          "clicks": 16,
+          "spend": 534.45,
+          "shows": 5739,
+          "goals": 2
+        },
+        "2026-08-09": {
+          "clicks": 17,
+          "spend": 696.07,
+          "shows": 8551,
+          "goals": 3
+        },
+        "2026-08-10": {
+          "clicks": 17,
+          "spend": 539.74,
+          "shows": 6891,
+          "goals": 4
+        },
+        "2026-08-11": {
+          "clicks": 9,
+          "spend": 695.3,
+          "shows": 6485,
+          "goals": 1
+        },
+        "2026-08-12": {
+          "clicks": 14,
+          "spend": 694.72,
+          "shows": 5326,
+          "goals": 2
+        },
+        "2026-08-13": {
+          "clicks": 13,
+          "spend": 689.19,
+          "shows": 4077,
+          "goals": 1
+        },
+        "2026-08-14": {
+          "clicks": 19,
+          "spend": 670.21,
+          "shows": 4462,
+          "goals": 2
+        },
+        "2026-08-15": {
+          "clicks": 12,
+          "spend": 398.35,
+          "shows": 3045,
+          "goals": 0
+        },
+        "2026-08-22": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 3,
+          "goals": 0
+        },
+        "2026-08-24": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 1,
+          "goals": 0
+        },
+        "2026-08-25": {
+          "clicks": 0,
+          "spend": 0.01,
+          "shows": 1,
+          "goals": 0
+        },
+        "2026-08-27": {
+          "clicks": 17,
+          "spend": 525.1,
+          "shows": 7793,
+          "goals": 0
+        },
+        "2026-08-28": {
+          "clicks": 17,
+          "spend": 864.56,
+          "shows": 4758,
+          "goals": 3
+        },
+        "2026-08-29": {
+          "clicks": 24,
+          "spend": 899.04,
+          "shows": 6784,
+          "goals": 3
+        },
+        "2026-08-30": {
+          "clicks": 33,
+          "spend": 891.24,
+          "shows": 9926,
+          "goals": 5
+        },
+        "2026-08-31": {
+          "clicks": 35,
+          "spend": 888.85,
+          "shows": 12471,
+          "goals": 4
+        },
+        "2026-09-01": {
+          "clicks": 28,
+          "spend": 875.34,
+          "shows": 14092,
+          "goals": 3
+        },
+        "2026-09-02": {
+          "clicks": 52,
+          "spend": 826.67,
+          "shows": 14163,
+          "goals": 1
+        },
+        "2026-09-03": {
+          "clicks": 32,
+          "spend": 882.71,
+          "shows": 13873,
+          "goals": 0
+        },
+        "2026-09-04": {
+          "clicks": 34,
+          "spend": 895.88,
+          "shows": 14668,
+          "goals": 4
+        },
+        "2026-09-05": {
+          "clicks": 35,
+          "spend": 899.39,
+          "shows": 12215,
+          "goals": 1
+        },
+        "2026-09-06": {
+          "clicks": 39,
+          "spend": 895.12,
+          "shows": 14047,
+          "goals": 3
+        },
+        "2026-09-07": {
+          "clicks": 41,
+          "spend": 894.19,
+          "shows": 14192,
+          "goals": 4
+        },
+        "2026-09-08": {
+          "clicks": 33,
+          "spend": 893.2,
+          "shows": 12006,
+          "goals": 1
+        },
+        "2026-09-09": {
+          "clicks": 32,
+          "spend": 882.48,
+          "shows": 11436,
+          "goals": 3
+        },
+        "2026-09-10": {
+          "clicks": 35,
+          "spend": 748.16,
+          "shows": 12624,
+          "goals": 4
+        },
+        "2026-09-11": {
+          "clicks": 23,
+          "spend": 897.37,
+          "shows": 13287,
+          "goals": 0
+        },
+        "2026-09-12": {
+          "clicks": 38,
+          "spend": 899.93,
+          "shows": 12782,
+          "goals": 3
+        },
+        "2026-09-13": {
+          "clicks": 46,
+          "spend": 895.14,
+          "shows": 14067,
+          "goals": 5
+        },
+        "2026-09-14": {
+          "clicks": 39,
+          "spend": 896.03,
+          "shows": 13216,
+          "goals": 2
+        },
+        "2026-09-15": {
+          "clicks": 39,
+          "spend": 884.13,
+          "shows": 12338,
+          "goals": 1
+        },
+        "2026-09-16": {
+          "clicks": 32,
+          "spend": 876.38,
+          "shows": 9433,
+          "goals": 1
+        },
+        "2026-09-17": {
+          "clicks": 32,
+          "spend": 875.98,
+          "shows": 9204,
+          "goals": 0
+        },
+        "2026-09-18": {
+          "clicks": 34,
+          "spend": 736,
+          "shows": 10358,
+          "goals": 2
+        },
+        "2026-09-19": {
+          "clicks": 31,
+          "spend": 898.33,
+          "shows": 9258,
+          "goals": 1
+        },
+        "2026-09-20": {
+          "clicks": 32,
+          "spend": 893.12,
+          "shows": 11461,
+          "goals": 1
+        },
+        "2026-09-21": {
+          "clicks": 30,
+          "spend": 893.37,
+          "shows": 11929,
+          "goals": 3
+        },
+        "2026-09-22": {
+          "clicks": 23,
+          "spend": 755.53,
+          "shows": 7768,
+          "goals": 1
+        },
+        "2026-09-23": {
+          "clicks": 14,
+          "spend": 591.55,
+          "shows": 4451,
+          "goals": 2
+        },
+        "2026-09-24": {
+          "clicks": 7,
+          "spend": 527.99,
+          "shows": 4310,
+          "goals": 2
+        },
+        "2026-09-25": {
+          "clicks": 10,
+          "spend": 584.32,
+          "shows": 3861,
+          "goals": 1
+        },
+        "2026-09-26": {
+          "clicks": 12,
+          "spend": 600,
+          "shows": 2466,
+          "goals": 3
+        },
+        "2026-09-27": {
+          "clicks": 8,
+          "spend": 598.65,
+          "shows": 2954,
+          "goals": 2
+        },
+        "2026-09-28": {
+          "clicks": 19,
+          "spend": 599.52,
+          "shows": 3609,
+          "goals": 2
+        },
+        "2026-09-29": {
+          "clicks": 19,
+          "spend": 596.07,
+          "shows": 3622,
+          "goals": 4
+        },
+        "2026-09-30": {
+          "clicks": 16,
+          "spend": 588.21,
+          "shows": 3841,
+          "goals": 2
+        },
+        "2026-10-01": {
+          "clicks": 10,
+          "spend": 596.41,
+          "shows": 5081,
+          "goals": 2
+        },
+        "2026-10-02": {
+          "clicks": 17,
+          "spend": 600,
+          "shows": 5101,
+          "goals": 5
+        },
+        "2026-10-03": {
+          "clicks": 11,
+          "spend": 600,
+          "shows": 4571,
+          "goals": 4
+        },
+        "2026-10-04": {
+          "clicks": 16,
+          "spend": 598.62,
+          "shows": 7911,
+          "goals": 1
+        },
+        "2026-10-05": {
+          "clicks": 10,
+          "spend": 455.09,
+          "shows": 4154,
+          "goals": 0
+        },
+        "2026-10-06": {
+          "clicks": 10,
+          "spend": 564.74,
+          "shows": 2327,
+          "goals": 2
+        },
+        "2026-10-07": {
+          "clicks": 13,
+          "spend": 741.01,
+          "shows": 2925,
+          "goals": 2
+        },
+        "2026-10-08": {
+          "clicks": 11,
+          "spend": 697.12,
+          "shows": 2978,
+          "goals": 0
+        },
+        "2026-10-09": {
+          "clicks": 6,
+          "spend": 798.81,
+          "shows": 2574,
+          "goals": 0
+        },
+        "2026-10-10": {
+          "clicks": 15,
+          "spend": 800,
+          "shows": 2446,
+          "goals": 3
+        },
+        "2026-10-11": {
+          "clicks": 11,
+          "spend": 798.35,
+          "shows": 3249,
+          "goals": 0
+        },
+        "2026-10-12": {
+          "clicks": 11,
+          "spend": 798.42,
+          "shows": 3373,
+          "goals": 1
+        },
+        "2026-10-13": {
+          "clicks": 7,
+          "spend": 794.04,
+          "shows": 2819,
+          "goals": 0
+        },
+        "2026-10-14": {
+          "clicks": 13,
+          "spend": 800,
+          "shows": 2839,
+          "goals": 0
+        },
+        "2026-10-15": {
+          "clicks": 14,
+          "spend": 800,
+          "shows": 2625,
+          "goals": 1
+        },
+        "2026-10-16": {
+          "clicks": 9,
+          "spend": 800,
+          "shows": 2459,
+          "goals": 0
+        },
+        "2026-10-17": {
+          "clicks": 13,
+          "spend": 796.05,
+          "shows": 2444,
+          "goals": 2
+        },
+        "2026-10-18": {
+          "clicks": 4,
+          "spend": 700,
+          "shows": 2963,
+          "goals": 0
+        },
+        "2026-10-19": {
+          "clicks": 5,
+          "spend": 796.33,
+          "shows": 3028,
+          "goals": 1
+        },
+        "2026-10-20": {
+          "clicks": 10,
+          "spend": 472.72,
+          "shows": 1747,
+          "goals": 2
+        },
+        "2026-10-21": {
+          "clicks": 3,
+          "spend": 198.11,
+          "shows": 749,
+          "goals": 0
+        },
+        "2026-10-22": {
+          "clicks": 3,
+          "spend": 199.77,
+          "shows": 707,
+          "goals": 1
+        },
+        "2026-10-23": {
+          "clicks": 2,
+          "spend": 99.54,
+          "shows": 1058,
+          "goals": 0
+        },
+        "2026-10-24": {
+          "clicks": 3,
+          "spend": 200,
+          "shows": 949,
+          "goals": 0
+        },
+        "2026-10-25": {
+          "clicks": 3,
+          "spend": 200,
+          "shows": 1092,
+          "goals": 0
+        },
+        "2026-10-26": {
+          "clicks": 2,
+          "spend": 199.53,
+          "shows": 1093,
+          "goals": 0
+        },
+        "2026-10-27": {
+          "clicks": 4,
+          "spend": 199.76,
+          "shows": 908,
+          "goals": 0
+        },
+        "2026-10-28": {
+          "clicks": 3,
+          "spend": 198.01,
+          "shows": 776,
+          "goals": 0
+        },
+        "2026-10-29": {
+          "clicks": 3,
+          "spend": 200,
+          "shows": 747,
+          "goals": 0
+        },
+        "2026-10-30": {
+          "clicks": 8,
+          "spend": 575.09,
+          "shows": 2045,
+          "goals": 2
+        },
+        "2026-10-31": {
+          "clicks": 11,
+          "spend": 600,
+          "shows": 2062,
+          "goals": 5
+        },
+        "2026-11-01": {
+          "clicks": 9,
+          "spend": 586.94,
+          "shows": 3020,
+          "goals": 2
+        },
+        "2026-11-02": {
+          "clicks": 9,
+          "spend": 600,
+          "shows": 2976,
+          "goals": 3
+        },
+        "2026-11-03": {
+          "clicks": 8,
+          "spend": 442.09,
+          "shows": 3715,
+          "goals": 0
+        },
+        "2026-11-04": {
+          "clicks": 9,
+          "spend": 500,
+          "shows": 3571,
+          "goals": 3
+        },
+        "2026-11-05": {
+          "clicks": 9,
+          "spend": 600,
+          "shows": 2852,
+          "goals": 2
+        },
+        "2026-11-06": {
+          "clicks": 3,
+          "spend": 300,
+          "shows": 2932,
+          "goals": 2
+        },
+        "2026-11-07": {
+          "clicks": 8,
+          "spend": 600,
+          "shows": 3132,
+          "goals": 1
+        },
+        "2026-11-08": {
+          "clicks": 9,
+          "spend": 500,
+          "shows": 3620,
+          "goals": 1
+        },
+        "2026-11-09": {
+          "clicks": 9,
+          "spend": 300,
+          "shows": 3170,
+          "goals": 3
+        },
+        "2026-11-10": {
+          "clicks": 8,
+          "spend": 500,
+          "shows": 2945,
+          "goals": 3
+        },
+        "2026-11-11": {
+          "clicks": 10,
+          "spend": 300,
+          "shows": 3154,
+          "goals": 4
+        },
+        "2026-11-12": {
+          "clicks": 11,
+          "spend": 467.31,
+          "shows": 3940,
+          "goals": 3
+        },
+        "2026-11-13": {
+          "clicks": 29,
+          "spend": 1000,
+          "shows": 4846,
+          "goals": 12
+        },
+        "2026-11-14": {
+          "clicks": 11,
+          "spend": 700,
+          "shows": 4841,
+          "goals": 2
+        },
+        "2026-11-15": {
+          "clicks": 21,
+          "spend": 900,
+          "shows": 4929,
+          "goals": 12
+        },
+        "2026-11-16": {
+          "clicks": 13,
+          "spend": 1000,
+          "shows": 4641,
+          "goals": 3
+        },
+        "2026-11-17": {
+          "clicks": 22,
+          "spend": 1000,
+          "shows": 5241,
+          "goals": 9
+        },
+        "2026-11-18": {
+          "clicks": 25,
+          "spend": 842.35,
+          "shows": 4352,
+          "goals": 9
+        },
+        "2026-11-19": {
+          "clicks": 18,
+          "spend": 974.33,
+          "shows": 4311,
+          "goals": 5
+        },
+        "2026-11-20": {
+          "clicks": 15,
+          "spend": 900,
+          "shows": 4599,
+          "goals": 7
+        },
+        "2026-11-21": {
+          "clicks": 19,
+          "spend": 937.26,
+          "shows": 4487,
+          "goals": 8
+        },
+        "2026-11-22": {
+          "clicks": 29,
+          "spend": 1000,
+          "shows": 4829,
+          "goals": 13
+        },
+        "2026-11-23": {
+          "clicks": 25,
+          "spend": 802.4,
+          "shows": 4813,
+          "goals": 7
+        },
+        "2026-11-24": {
+          "clicks": 20,
+          "spend": 991.91,
+          "shows": 4727,
+          "goals": 5
+        },
+        "2026-11-25": {
+          "clicks": 17,
+          "spend": 897,
+          "shows": 4537,
+          "goals": 8
+        },
+        "2026-11-26": {
+          "clicks": 9,
+          "spend": 600,
+          "shows": 2462,
+          "goals": 3
+        },
+        "2026-11-27": {
+          "clicks": 1,
+          "spend": 470.32,
+          "shows": 2419,
+          "goals": 0
+        },
+        "2026-11-28": {
+          "clicks": 5,
+          "spend": 500,
+          "shows": 2555,
+          "goals": 2
+        },
+        "2026-11-29": {
+          "clicks": 8,
+          "spend": 600,
+          "shows": 3050,
+          "goals": 0
+        },
+        "2026-11-30": {
+          "clicks": 7,
+          "spend": 600,
+          "shows": 2788,
+          "goals": 3
+        },
+        "2026-12-01": {
+          "clicks": 7,
+          "spend": 482.14,
+          "shows": 3267,
+          "goals": 1
+        },
+        "2026-12-02": {
+          "clicks": 3,
+          "spend": 300,
+          "shows": 2933,
+          "goals": 2
+        },
+        "2026-12-03": {
+          "clicks": 7,
+          "spend": 300,
+          "shows": 3111,
+          "goals": 2
+        },
+        "2026-12-04": {
+          "clicks": 10,
+          "spend": 300,
+          "shows": 3097,
+          "goals": 2
+        },
+        "2026-12-05": {
+          "clicks": 5,
+          "spend": 300,
+          "shows": 2729,
+          "goals": 1
+        },
+        "2026-12-06": {
+          "clicks": 4,
+          "spend": 300,
+          "shows": 2911,
+          "goals": 1
+        },
+        "2026-12-07": {
+          "clicks": 5,
+          "spend": 300,
+          "shows": 3094,
+          "goals": 0
+        },
+        "2026-12-08": {
+          "clicks": 8,
+          "spend": 296.45,
+          "shows": 2719,
+          "goals": 1
+        },
+        "2026-12-09": {
+          "clicks": 4,
+          "spend": 300,
+          "shows": 2541,
+          "goals": 1
+        },
+        "2026-12-10": {
+          "clicks": 5,
+          "spend": 297.18,
+          "shows": 2594,
+          "goals": 0
+        },
+        "2026-12-11": {
+          "clicks": 3,
+          "spend": 300,
+          "shows": 2008,
+          "goals": 1
+        },
+        "2026-12-12": {
+          "clicks": 6,
+          "spend": 300,
+          "shows": 2322,
+          "goals": 2
+        },
+        "2026-12-13": {
+          "clicks": 6,
+          "spend": 300,
+          "shows": 2669,
+          "goals": 1
+        },
+        "2026-12-14": {
+          "clicks": 12,
+          "spend": 556.77,
+          "shows": 5374,
+          "goals": 4
+        },
+        "2026-12-15": {
+          "clicks": 12,
+          "spend": 600,
+          "shows": 4275,
+          "goals": 1
+        },
+        "2026-12-16": {
+          "clicks": 5,
+          "spend": 600,
+          "shows": 4207,
+          "goals": 1
+        },
+        "2026-12-17": {
+          "clicks": 9,
+          "spend": 594.98,
+          "shows": 4784,
+          "goals": 3
+        },
+        "2026-12-18": {
+          "clicks": 16,
+          "spend": 600,
+          "shows": 4462,
+          "goals": 4
+        },
+        "2026-12-19": {
+          "clicks": 13,
+          "spend": 600,
+          "shows": 4505,
+          "goals": 2
+        },
+        "2026-12-20": {
+          "clicks": 10,
+          "spend": 600,
+          "shows": 5232,
+          "goals": 2
+        },
+        "2026-12-21": {
+          "clicks": 8,
+          "spend": 601.46,
+          "shows": 5121,
+          "goals": 1
+        },
+        "2026-12-22": {
+          "clicks": 8,
+          "spend": 600.2,
+          "shows": 5117,
+          "goals": 1
+        },
+        "2026-12-23": {
+          "clicks": 6,
+          "spend": 600.91,
+          "shows": 4980,
+          "goals": 2
+        },
+        "2026-12-24": {
+          "clicks": 8,
+          "spend": 601.5,
+          "shows": 4778,
+          "goals": 1
+        },
+        "2026-12-25": {
+          "clicks": 7,
+          "spend": 527.31,
+          "shows": 4120,
+          "goals": 3
+        }
       }
     },
     {
       "extId": 24158606,
       "name": "Мельников",
       "clientName": "Андрей Мельников",
-      "status": "error",
-      "statusNote": "fetch failed",
-      "lastSyncAt": "2026-12-25T10:37:55.012Z",
-      "balanceTotal": null,
-      "balanceReal": null,
-      "balanceBonus": null,
-      "spendYesterday": null,
-      "spendDayBefore": null,
-      "spendMonth": null,
+      "status": "ok",
+      "statusNote": null,
+      "lastSyncAt": "2026-12-25T18:23:57.477Z",
+      "balanceTotal": 274.15,
+      "balanceReal": 0,
+      "balanceBonus": 274.15,
+      "spendYesterday": 0,
+      "spendDayBefore": 0,
+      "spendMonth": 0,
       "messagesYesterday": 0,
       "messagesMonth": 9,
       "messagesSource": "group",
@@ -112,27 +1185,284 @@
       "msgDailyFrom": "2026-11-12",
       "groupName": "Воздушные шары в Воткинске / Доставка 24/7",
       "groupMembers": 135,
-      "campaignsCount": null,
-      "clicks7": [],
+      "campaignsCount": 10,
+      "clicks7": [
+        {
+          "date": "2026-12-19",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-20",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-21",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-22",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-23",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-24",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-25",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": true
+        }
+      ],
       "clicks7Total": {
         "clicks": 0,
         "spend": 0,
         "cpc": null
+      },
+      "dailyFrom": "2026-06-25",
+      "daily": {
+        "2026-10-22": {
+          "clicks": 17,
+          "spend": 266.93,
+          "shows": 2210,
+          "goals": 16
+        },
+        "2026-10-23": {
+          "clicks": 49,
+          "spend": 800.46,
+          "shows": 5467,
+          "goals": 46
+        },
+        "2026-10-24": {
+          "clicks": 20,
+          "spend": 634.59,
+          "shows": 3705,
+          "goals": 22
+        },
+        "2026-10-25": {
+          "clicks": 5,
+          "spend": 287.87,
+          "shows": 505,
+          "goals": 5
+        },
+        "2026-10-26": {
+          "clicks": 7,
+          "spend": 287.71,
+          "shows": 519,
+          "goals": 7
+        },
+        "2026-10-27": {
+          "clicks": 10,
+          "spend": 587.58,
+          "shows": 3726,
+          "goals": 6
+        },
+        "2026-10-28": {
+          "clicks": 11,
+          "spend": 554.8,
+          "shows": 2773,
+          "goals": 7
+        },
+        "2026-10-29": {
+          "clicks": 5,
+          "spend": 525.75,
+          "shows": 2238,
+          "goals": 2
+        },
+        "2026-10-30": {
+          "clicks": 23,
+          "spend": 760.41,
+          "shows": 3448,
+          "goals": 10
+        },
+        "2026-10-31": {
+          "clicks": 24,
+          "spend": 721.37,
+          "shows": 2618,
+          "goals": 16
+        },
+        "2026-11-01": {
+          "clicks": 13,
+          "spend": 728.4,
+          "shows": 1918,
+          "goals": 5
+        },
+        "2026-11-02": {
+          "clicks": 17,
+          "spend": 774.19,
+          "shows": 1940,
+          "goals": 2
+        },
+        "2026-11-03": {
+          "clicks": 9,
+          "spend": 747.22,
+          "shows": 1773,
+          "goals": 4
+        },
+        "2026-11-04": {
+          "clicks": 7,
+          "spend": 795.78,
+          "shows": 1601,
+          "goals": 1
+        },
+        "2026-11-05": {
+          "clicks": 9,
+          "spend": 643.73,
+          "shows": 2696,
+          "goals": 5
+        },
+        "2026-11-06": {
+          "clicks": 12,
+          "spend": 498.59,
+          "shows": 3224,
+          "goals": 10
+        },
+        "2026-11-07": {
+          "clicks": 22,
+          "spend": 500,
+          "shows": 3218,
+          "goals": 22
+        },
+        "2026-11-08": {
+          "clicks": 9,
+          "spend": 494.03,
+          "shows": 3632,
+          "goals": 8
+        },
+        "2026-11-09": {
+          "clicks": 11,
+          "spend": 489.14,
+          "shows": 3560,
+          "goals": 11
+        },
+        "2026-11-10": {
+          "clicks": 15,
+          "spend": 426.6,
+          "shows": 2437,
+          "goals": 10
+        },
+        "2026-11-11": {
+          "clicks": 25,
+          "spend": 407.02,
+          "shows": 2906,
+          "goals": 0
+        },
+        "2026-11-12": {
+          "clicks": 18,
+          "spend": 300,
+          "shows": 2371,
+          "goals": 1
+        },
+        "2026-11-13": {
+          "clicks": 18,
+          "spend": 300,
+          "shows": 2923,
+          "goals": 0
+        },
+        "2026-11-14": {
+          "clicks": 19,
+          "spend": 300,
+          "shows": 4011,
+          "goals": 0
+        },
+        "2026-11-15": {
+          "clicks": 19,
+          "spend": 299.75,
+          "shows": 4829,
+          "goals": 0
+        },
+        "2026-11-16": {
+          "clicks": 14,
+          "spend": 295.28,
+          "shows": 4399,
+          "goals": 0
+        },
+        "2026-11-17": {
+          "clicks": 15,
+          "spend": 295.34,
+          "shows": 4504,
+          "goals": 0
+        },
+        "2026-11-18": {
+          "clicks": 20,
+          "spend": 299.9,
+          "shows": 4016,
+          "goals": 0
+        },
+        "2026-11-19": {
+          "clicks": 10,
+          "spend": 293.15,
+          "shows": 3410,
+          "goals": 0
+        },
+        "2026-11-20": {
+          "clicks": 16,
+          "spend": 519.67,
+          "shows": 3331,
+          "goals": 0
+        },
+        "2026-11-21": {
+          "clicks": 20,
+          "spend": 516.25,
+          "shows": 3350,
+          "goals": 0
+        },
+        "2026-11-22": {
+          "clicks": 7,
+          "spend": 521.79,
+          "shows": 3663,
+          "goals": 0
+        },
+        "2026-11-23": {
+          "clicks": 21,
+          "spend": 510.13,
+          "shows": 3779,
+          "goals": 0
+        },
+        "2026-11-24": {
+          "clicks": 0,
+          "spend": 10,
+          "shows": 71,
+          "goals": 0
+        }
       }
     },
     {
       "extId": 15545622,
       "name": "Твои шарики",
       "clientName": "В. Шаров",
-      "status": "error",
-      "statusNote": "fetch failed",
-      "lastSyncAt": "2026-12-25T10:38:05.504Z",
-      "balanceTotal": null,
-      "balanceReal": null,
-      "balanceBonus": null,
-      "spendYesterday": null,
-      "spendDayBefore": null,
-      "spendMonth": null,
+      "status": "ok",
+      "statusNote": null,
+      "lastSyncAt": "2026-12-25T18:24:01.090Z",
+      "balanceTotal": 0,
+      "balanceReal": 0,
+      "balanceBonus": 0,
+      "spendYesterday": 276.07,
+      "spendDayBefore": 255.13,
+      "spendMonth": 9263.65,
       "messagesYesterday": 1,
       "messagesMonth": 63,
       "messagesSource": "group",
@@ -183,27 +1513,1046 @@
       "msgDailyFrom": "2026-11-10",
       "groupName": "Гелиевые шарики Нижний Новгород",
       "groupMembers": 13789,
-      "campaignsCount": null,
-      "clicks7": [],
+      "campaignsCount": 30,
+      "clicks7": [
+        {
+          "date": "2026-12-19",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-20",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-21",
+          "clicks": 0,
+          "spend": 161.98,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-22",
+          "clicks": 3,
+          "spend": 297.34,
+          "cpc": 99.11333333333333,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-23",
+          "clicks": 4,
+          "spend": 255.13,
+          "cpc": 63.7825,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-24",
+          "clicks": 2,
+          "spend": 276.07,
+          "cpc": 138.035,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-25",
+          "clicks": 1,
+          "spend": 9.48,
+          "cpc": 9.48,
+          "isToday": true
+        }
+      ],
       "clicks7Total": {
-        "clicks": 0,
-        "spend": 0,
-        "cpc": null
+        "clicks": 10,
+        "spend": 1000,
+        "cpc": 100
+      },
+      "dailyFrom": "2026-06-25",
+      "daily": {
+        "2026-06-26": {
+          "clicks": 5,
+          "spend": 355.52,
+          "shows": 1180,
+          "goals": 4
+        },
+        "2026-06-27": {
+          "clicks": 9,
+          "spend": 400,
+          "shows": 1644,
+          "goals": 8
+        },
+        "2026-06-28": {
+          "clicks": 7,
+          "spend": 244.45,
+          "shows": 1497,
+          "goals": 4
+        },
+        "2026-06-29": {
+          "clicks": 0,
+          "spend": 0.03,
+          "shows": 30,
+          "goals": 1
+        },
+        "2026-07-01": {
+          "clicks": 9,
+          "spend": 400,
+          "shows": 2718,
+          "goals": 7
+        },
+        "2026-07-02": {
+          "clicks": 17,
+          "spend": 400,
+          "shows": 2779,
+          "goals": 13
+        },
+        "2026-07-03": {
+          "clicks": 14,
+          "spend": 400,
+          "shows": 2670,
+          "goals": 10
+        },
+        "2026-07-04": {
+          "clicks": 11,
+          "spend": 400,
+          "shows": 2580,
+          "goals": 8
+        },
+        "2026-07-05": {
+          "clicks": 12,
+          "spend": 400,
+          "shows": 2649,
+          "goals": 7
+        },
+        "2026-07-06": {
+          "clicks": 9,
+          "spend": 390.89,
+          "shows": 2573,
+          "goals": 7
+        },
+        "2026-07-07": {
+          "clicks": 14,
+          "spend": 398.95,
+          "shows": 2598,
+          "goals": 11
+        },
+        "2026-07-08": {
+          "clicks": 10,
+          "spend": 400,
+          "shows": 2360,
+          "goals": 8
+        },
+        "2026-07-09": {
+          "clicks": 14,
+          "spend": 400,
+          "shows": 1933,
+          "goals": 10
+        },
+        "2026-07-10": {
+          "clicks": 7,
+          "spend": 400,
+          "shows": 1777,
+          "goals": 6
+        },
+        "2026-07-11": {
+          "clicks": 8,
+          "spend": 600,
+          "shows": 1766,
+          "goals": 6
+        },
+        "2026-07-12": {
+          "clicks": 2,
+          "spend": 118.65,
+          "shows": 489,
+          "goals": 2
+        },
+        "2026-07-14": {
+          "clicks": 6,
+          "spend": 594.09,
+          "shows": 2305,
+          "goals": 7
+        },
+        "2026-07-15": {
+          "clicks": 8,
+          "spend": 405.91,
+          "shows": 1855,
+          "goals": 7
+        },
+        "2026-07-19": {
+          "clicks": 3,
+          "spend": 594.86,
+          "shows": 2061,
+          "goals": 4
+        },
+        "2026-07-20": {
+          "clicks": 8,
+          "spend": 405.14,
+          "shows": 1840,
+          "goals": 7
+        },
+        "2026-07-21": {
+          "clicks": 8,
+          "spend": 588.11,
+          "shows": 1370,
+          "goals": 5
+        },
+        "2026-07-22": {
+          "clicks": 10,
+          "spend": 411.89,
+          "shows": 1869,
+          "goals": 7
+        },
+        "2026-07-23": {
+          "clicks": 3,
+          "spend": 554.93,
+          "shows": 1086,
+          "goals": 3
+        },
+        "2026-07-24": {
+          "clicks": 12,
+          "spend": 445.07,
+          "shows": 1973,
+          "goals": 12
+        },
+        "2026-07-29": {
+          "clicks": 16,
+          "spend": 573.05,
+          "shows": 2132,
+          "goals": 8
+        },
+        "2026-07-30": {
+          "clicks": 11,
+          "spend": 592.77,
+          "shows": 2102,
+          "goals": 10
+        },
+        "2026-07-31": {
+          "clicks": 6,
+          "spend": 334.19,
+          "shows": 1392,
+          "goals": 6
+        },
+        "2026-08-01": {
+          "clicks": 12,
+          "spend": 588.99,
+          "shows": 1759,
+          "goals": 9
+        },
+        "2026-08-02": {
+          "clicks": 5,
+          "spend": 447.29,
+          "shows": 1545,
+          "goals": 5
+        },
+        "2026-08-04": {
+          "clicks": 9,
+          "spend": 595.88,
+          "shows": 2099,
+          "goals": 9
+        },
+        "2026-08-05": {
+          "clicks": 18,
+          "spend": 592.33,
+          "shows": 2221,
+          "goals": 14
+        },
+        "2026-08-06": {
+          "clicks": 3,
+          "spend": 600,
+          "shows": 1840,
+          "goals": 2
+        },
+        "2026-08-07": {
+          "clicks": 7,
+          "spend": 598.89,
+          "shows": 1869,
+          "goals": 6
+        },
+        "2026-08-08": {
+          "clicks": 6,
+          "spend": 597.52,
+          "shows": 1544,
+          "goals": 6
+        },
+        "2026-08-09": {
+          "clicks": 9,
+          "spend": 600,
+          "shows": 1693,
+          "goals": 7
+        },
+        "2026-08-10": {
+          "clicks": 13,
+          "spend": 597.95,
+          "shows": 1765,
+          "goals": 11
+        },
+        "2026-08-11": {
+          "clicks": 7,
+          "spend": 507.16,
+          "shows": 1632,
+          "goals": 7
+        },
+        "2026-08-12": {
+          "clicks": 7,
+          "spend": 598.46,
+          "shows": 2088,
+          "goals": 4
+        },
+        "2026-08-13": {
+          "clicks": 6,
+          "spend": 341.89,
+          "shows": 1480,
+          "goals": 5
+        },
+        "2026-08-15": {
+          "clicks": 5,
+          "spend": 509.82,
+          "shows": 1306,
+          "goals": 2
+        },
+        "2026-08-16": {
+          "clicks": 6,
+          "spend": 600,
+          "shows": 2382,
+          "goals": 6
+        },
+        "2026-08-17": {
+          "clicks": 9,
+          "spend": 599.34,
+          "shows": 2530,
+          "goals": 8
+        },
+        "2026-08-18": {
+          "clicks": 12,
+          "spend": 595.14,
+          "shows": 2454,
+          "goals": 9
+        },
+        "2026-08-19": {
+          "clicks": 14,
+          "spend": 443.3,
+          "shows": 1892,
+          "goals": 12
+        },
+        "2026-08-20": {
+          "clicks": 6,
+          "spend": 450,
+          "shows": 2020,
+          "goals": 6
+        },
+        "2026-08-21": {
+          "clicks": 23,
+          "spend": 461.01,
+          "shows": 4924,
+          "goals": 4
+        },
+        "2026-08-22": {
+          "clicks": 22,
+          "spend": 400,
+          "shows": 3225,
+          "goals": 3
+        },
+        "2026-08-23": {
+          "clicks": 13,
+          "spend": 400,
+          "shows": 3151,
+          "goals": 2
+        },
+        "2026-08-24": {
+          "clicks": 2,
+          "spend": 41.4,
+          "shows": 407,
+          "goals": 0
+        },
+        "2026-08-26": {
+          "clicks": 14,
+          "spend": 308.43,
+          "shows": 2573,
+          "goals": 4
+        },
+        "2026-08-27": {
+          "clicks": 19,
+          "spend": 564.81,
+          "shows": 5443,
+          "goals": 2
+        },
+        "2026-08-28": {
+          "clicks": 8,
+          "spend": 126.77,
+          "shows": 1506,
+          "goals": 1
+        },
+        "2026-09-01": {
+          "clicks": 46,
+          "spend": 595.16,
+          "shows": 11875,
+          "goals": 0
+        },
+        "2026-09-02": {
+          "clicks": 32,
+          "spend": 720.81,
+          "shows": 7914,
+          "goals": 9
+        },
+        "2026-09-03": {
+          "clicks": 12,
+          "spend": 499.41,
+          "shows": 1843,
+          "goals": 11
+        },
+        "2026-09-04": {
+          "clicks": 5,
+          "spend": 497.83,
+          "shows": 1839,
+          "goals": 5
+        },
+        "2026-09-05": {
+          "clicks": 7,
+          "spend": 500,
+          "shows": 1764,
+          "goals": 5
+        },
+        "2026-09-06": {
+          "clicks": 8,
+          "spend": 500,
+          "shows": 1837,
+          "goals": 4
+        },
+        "2026-09-07": {
+          "clicks": 14,
+          "spend": 500,
+          "shows": 1963,
+          "goals": 8
+        },
+        "2026-09-08": {
+          "clicks": 4,
+          "spend": 500,
+          "shows": 1714,
+          "goals": 4
+        },
+        "2026-09-09": {
+          "clicks": 10,
+          "spend": 498.07,
+          "shows": 1661,
+          "goals": 10
+        },
+        "2026-09-10": {
+          "clicks": 4,
+          "spend": 493.96,
+          "shows": 1733,
+          "goals": 3
+        },
+        "2026-09-11": {
+          "clicks": 5,
+          "spend": 338.03,
+          "shows": 681,
+          "goals": 5
+        },
+        "2026-09-12": {
+          "clicks": 5,
+          "spend": 500,
+          "shows": 1221,
+          "goals": 4
+        },
+        "2026-09-13": {
+          "clicks": 12,
+          "spend": 500,
+          "shows": 1490,
+          "goals": 7
+        },
+        "2026-09-14": {
+          "clicks": 5,
+          "spend": 500,
+          "shows": 1439,
+          "goals": 3
+        },
+        "2026-09-15": {
+          "clicks": 3,
+          "spend": 285.86,
+          "shows": 997,
+          "goals": 2
+        },
+        "2026-09-16": {
+          "clicks": 6,
+          "spend": 500,
+          "shows": 1344,
+          "goals": 6
+        },
+        "2026-09-17": {
+          "clicks": 9,
+          "spend": 500,
+          "shows": 1289,
+          "goals": 7
+        },
+        "2026-09-18": {
+          "clicks": 7,
+          "spend": 500,
+          "shows": 1168,
+          "goals": 6
+        },
+        "2026-09-19": {
+          "clicks": 12,
+          "spend": 738.14,
+          "shows": 2015,
+          "goals": 5
+        },
+        "2026-09-20": {
+          "clicks": 13,
+          "spend": 686.01,
+          "shows": 2635,
+          "goals": 3
+        },
+        "2026-09-21": {
+          "clicks": 11,
+          "spend": 532.5,
+          "shows": 2456,
+          "goals": 6
+        },
+        "2026-09-22": {
+          "clicks": 17,
+          "spend": 498.54,
+          "shows": 2253,
+          "goals": 4
+        },
+        "2026-09-23": {
+          "clicks": 10,
+          "spend": 532.5,
+          "shows": 2291,
+          "goals": 0
+        },
+        "2026-09-24": {
+          "clicks": 15,
+          "spend": 532.49,
+          "shows": 2267,
+          "goals": 3
+        },
+        "2026-09-25": {
+          "clicks": 10,
+          "spend": 529.74,
+          "shows": 2158,
+          "goals": 2
+        },
+        "2026-09-26": {
+          "clicks": 12,
+          "spend": 532.5,
+          "shows": 2188,
+          "goals": 4
+        },
+        "2026-09-27": {
+          "clicks": 15,
+          "spend": 532.5,
+          "shows": 2324,
+          "goals": 6
+        },
+        "2026-09-28": {
+          "clicks": 10,
+          "spend": 532.5,
+          "shows": 2403,
+          "goals": 5
+        },
+        "2026-09-29": {
+          "clicks": 9,
+          "spend": 532.5,
+          "shows": 2256,
+          "goals": 2
+        },
+        "2026-09-30": {
+          "clicks": 7,
+          "spend": 532.5,
+          "shows": 2183,
+          "goals": 2
+        },
+        "2026-10-01": {
+          "clicks": 9,
+          "spend": 532.5,
+          "shows": 2306,
+          "goals": 5
+        },
+        "2026-10-02": {
+          "clicks": 5,
+          "spend": 532.5,
+          "shows": 2298,
+          "goals": 2
+        },
+        "2026-10-03": {
+          "clicks": 15,
+          "spend": 532.5,
+          "shows": 2149,
+          "goals": 5
+        },
+        "2026-10-04": {
+          "clicks": 12,
+          "spend": 532.5,
+          "shows": 2285,
+          "goals": 7
+        },
+        "2026-10-05": {
+          "clicks": 7,
+          "spend": 527.29,
+          "shows": 2274,
+          "goals": 3
+        },
+        "2026-10-06": {
+          "clicks": 10,
+          "spend": 532.5,
+          "shows": 2221,
+          "goals": 4
+        },
+        "2026-10-07": {
+          "clicks": 10,
+          "spend": 532.5,
+          "shows": 2188,
+          "goals": 4
+        },
+        "2026-10-08": {
+          "clicks": 6,
+          "spend": 532.5,
+          "shows": 2178,
+          "goals": 1
+        },
+        "2026-10-09": {
+          "clicks": 10,
+          "spend": 532.5,
+          "shows": 2146,
+          "goals": 4
+        },
+        "2026-10-10": {
+          "clicks": 13,
+          "spend": 532.5,
+          "shows": 2100,
+          "goals": 4
+        },
+        "2026-10-11": {
+          "clicks": 14,
+          "spend": 532.5,
+          "shows": 2305,
+          "goals": 7
+        },
+        "2026-10-12": {
+          "clicks": 11,
+          "spend": 532.5,
+          "shows": 2620,
+          "goals": 6
+        },
+        "2026-10-13": {
+          "clicks": 8,
+          "spend": 532.5,
+          "shows": 2230,
+          "goals": 4
+        },
+        "2026-10-14": {
+          "clicks": 13,
+          "spend": 532.5,
+          "shows": 2215,
+          "goals": 7
+        },
+        "2026-10-15": {
+          "clicks": 5,
+          "spend": 532.5,
+          "shows": 2195,
+          "goals": 3
+        },
+        "2026-10-16": {
+          "clicks": 7,
+          "spend": 532.5,
+          "shows": 1781,
+          "goals": 5
+        },
+        "2026-10-17": {
+          "clicks": 8,
+          "spend": 532.5,
+          "shows": 2014,
+          "goals": 0
+        },
+        "2026-10-18": {
+          "clicks": 14,
+          "spend": 532.5,
+          "shows": 2152,
+          "goals": 6
+        },
+        "2026-10-19": {
+          "clicks": 11,
+          "spend": 532.5,
+          "shows": 2286,
+          "goals": 3
+        },
+        "2026-10-20": {
+          "clicks": 4,
+          "spend": 509.89,
+          "shows": 1764,
+          "goals": 3
+        },
+        "2026-10-21": {
+          "clicks": 8,
+          "spend": 530.6,
+          "shows": 2006,
+          "goals": 4
+        },
+        "2026-10-22": {
+          "clicks": 3,
+          "spend": 532.5,
+          "shows": 2161,
+          "goals": 0
+        },
+        "2026-10-23": {
+          "clicks": 7,
+          "spend": 532.5,
+          "shows": 2077,
+          "goals": 2
+        },
+        "2026-10-24": {
+          "clicks": 9,
+          "spend": 532.5,
+          "shows": 2080,
+          "goals": 6
+        },
+        "2026-10-25": {
+          "clicks": 10,
+          "spend": 527.45,
+          "shows": 2020,
+          "goals": 4
+        },
+        "2026-10-26": {
+          "clicks": 9,
+          "spend": 532.5,
+          "shows": 2326,
+          "goals": 5
+        },
+        "2026-10-27": {
+          "clicks": 4,
+          "spend": 365.93,
+          "shows": 1530,
+          "goals": 0
+        },
+        "2026-10-30": {
+          "clicks": 4,
+          "spend": 52.19,
+          "shows": 239,
+          "goals": 2
+        },
+        "2026-10-31": {
+          "clicks": 10,
+          "spend": 532.5,
+          "shows": 2258,
+          "goals": 3
+        },
+        "2026-11-01": {
+          "clicks": 11,
+          "spend": 532.5,
+          "shows": 2885,
+          "goals": 2
+        },
+        "2026-11-02": {
+          "clicks": 11,
+          "spend": 532.5,
+          "shows": 2781,
+          "goals": 6
+        },
+        "2026-11-03": {
+          "clicks": 5,
+          "spend": 532.5,
+          "shows": 2573,
+          "goals": 1
+        },
+        "2026-11-04": {
+          "clicks": 9,
+          "spend": 532.5,
+          "shows": 2047,
+          "goals": 2
+        },
+        "2026-11-05": {
+          "clicks": 9,
+          "spend": 532.5,
+          "shows": 1974,
+          "goals": 2
+        },
+        "2026-11-06": {
+          "clicks": 4,
+          "spend": 532.5,
+          "shows": 2042,
+          "goals": 2
+        },
+        "2026-11-07": {
+          "clicks": 6,
+          "spend": 532.5,
+          "shows": 1961,
+          "goals": 2
+        },
+        "2026-11-08": {
+          "clicks": 12,
+          "spend": 532.5,
+          "shows": 2012,
+          "goals": 1
+        },
+        "2026-11-09": {
+          "clicks": 19,
+          "spend": 532.5,
+          "shows": 2048,
+          "goals": 8
+        },
+        "2026-11-10": {
+          "clicks": 4,
+          "spend": 532.5,
+          "shows": 2018,
+          "goals": 1
+        },
+        "2026-11-11": {
+          "clicks": 16,
+          "spend": 532.5,
+          "shows": 2381,
+          "goals": 5
+        },
+        "2026-11-12": {
+          "clicks": 9,
+          "spend": 532.5,
+          "shows": 2500,
+          "goals": 4
+        },
+        "2026-11-13": {
+          "clicks": 10,
+          "spend": 532.5,
+          "shows": 2448,
+          "goals": 5
+        },
+        "2026-11-14": {
+          "clicks": 9,
+          "spend": 532.5,
+          "shows": 2402,
+          "goals": 2
+        },
+        "2026-11-15": {
+          "clicks": 8,
+          "spend": 532.5,
+          "shows": 2536,
+          "goals": 3
+        },
+        "2026-11-16": {
+          "clicks": 12,
+          "spend": 532.5,
+          "shows": 2588,
+          "goals": 6
+        },
+        "2026-11-17": {
+          "clicks": 13,
+          "spend": 532.5,
+          "shows": 2294,
+          "goals": 6
+        },
+        "2026-11-18": {
+          "clicks": 6,
+          "spend": 532.5,
+          "shows": 2357,
+          "goals": 2
+        },
+        "2026-11-19": {
+          "clicks": 9,
+          "spend": 522.76,
+          "shows": 2534,
+          "goals": 5
+        },
+        "2026-11-20": {
+          "clicks": 13,
+          "spend": 532.5,
+          "shows": 2099,
+          "goals": 3
+        },
+        "2026-11-21": {
+          "clicks": 4,
+          "spend": 532.5,
+          "shows": 2068,
+          "goals": 1
+        },
+        "2026-11-22": {
+          "clicks": 13,
+          "spend": 532.5,
+          "shows": 2273,
+          "goals": 4
+        },
+        "2026-11-23": {
+          "clicks": 22,
+          "spend": 532.5,
+          "shows": 2379,
+          "goals": 10
+        },
+        "2026-11-24": {
+          "clicks": 15,
+          "spend": 532.5,
+          "shows": 2413,
+          "goals": 9
+        },
+        "2026-11-25": {
+          "clicks": 17,
+          "spend": 532.5,
+          "shows": 2457,
+          "goals": 4
+        },
+        "2026-11-26": {
+          "clicks": 15,
+          "spend": 451.79,
+          "shows": 1790,
+          "goals": 7
+        },
+        "2026-11-27": {
+          "clicks": 17,
+          "spend": 532.5,
+          "shows": 2442,
+          "goals": 6
+        },
+        "2026-11-28": {
+          "clicks": 2,
+          "spend": 180.4,
+          "shows": 779,
+          "goals": 0
+        },
+        "2026-12-01": {
+          "clicks": 9,
+          "spend": 532.5,
+          "shows": 2327,
+          "goals": 3
+        },
+        "2026-12-02": {
+          "clicks": 4,
+          "spend": 532.5,
+          "shows": 2367,
+          "goals": 1
+        },
+        "2026-12-03": {
+          "clicks": 8,
+          "spend": 532.5,
+          "shows": 2074,
+          "goals": 4
+        },
+        "2026-12-04": {
+          "clicks": 2,
+          "spend": 532.5,
+          "shows": 1902,
+          "goals": 1
+        },
+        "2026-12-05": {
+          "clicks": 7,
+          "spend": 532.5,
+          "shows": 1850,
+          "goals": 2
+        },
+        "2026-12-06": {
+          "clicks": 12,
+          "spend": 532.5,
+          "shows": 1835,
+          "goals": 4
+        },
+        "2026-12-07": {
+          "clicks": 8,
+          "spend": 532.5,
+          "shows": 1956,
+          "goals": 3
+        },
+        "2026-12-08": {
+          "clicks": 7,
+          "spend": 475.84,
+          "shows": 1362,
+          "goals": 3
+        },
+        "2026-12-09": {
+          "clicks": 2,
+          "spend": 300,
+          "shows": 444,
+          "goals": 2
+        },
+        "2026-12-10": {
+          "clicks": 2,
+          "spend": 300,
+          "shows": 361,
+          "goals": 2
+        },
+        "2026-12-11": {
+          "clicks": 0,
+          "spend": 300,
+          "shows": 347,
+          "goals": 0
+        },
+        "2026-12-12": {
+          "clicks": 1,
+          "spend": 300,
+          "shows": 336,
+          "goals": 1
+        },
+        "2026-12-13": {
+          "clicks": 2,
+          "spend": 300,
+          "shows": 303,
+          "goals": 2
+        },
+        "2026-12-14": {
+          "clicks": 1,
+          "spend": 299.63,
+          "shows": 444,
+          "goals": 1
+        },
+        "2026-12-15": {
+          "clicks": 1,
+          "spend": 300,
+          "shows": 348,
+          "goals": 1
+        },
+        "2026-12-16": {
+          "clicks": 1,
+          "spend": 272.97,
+          "shows": 364,
+          "goals": 1
+        },
+        "2026-12-17": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 1,
+          "goals": 0
+        },
+        "2026-12-21": {
+          "clicks": 0,
+          "spend": 161.98,
+          "shows": 268,
+          "goals": 0
+        },
+        "2026-12-22": {
+          "clicks": 3,
+          "spend": 297.34,
+          "shows": 967,
+          "goals": 3
+        },
+        "2026-12-23": {
+          "clicks": 4,
+          "spend": 255.13,
+          "shows": 1191,
+          "goals": 0
+        },
+        "2026-12-24": {
+          "clicks": 2,
+          "spend": 276.07,
+          "shows": 1363,
+          "goals": 2
+        },
+        "2026-12-25": {
+          "clicks": 1,
+          "spend": 9.48,
+          "shows": 47,
+          "goals": 1
+        }
       }
     },
     {
       "extId": 26047668,
       "name": "ШАРТ",
       "clientName": "В. Шаров",
-      "status": "error",
-      "statusNote": "fetch failed",
-      "lastSyncAt": "2026-12-25T10:38:15.997Z",
-      "balanceTotal": null,
-      "balanceReal": null,
-      "balanceBonus": null,
-      "spendYesterday": null,
-      "spendDayBefore": null,
-      "spendMonth": null,
+      "status": "ok",
+      "statusNote": null,
+      "lastSyncAt": "2026-12-25T18:24:03.968Z",
+      "balanceTotal": 1238.97,
+      "balanceReal": 1100.23,
+      "balanceBonus": 138.74,
+      "spendYesterday": 0,
+      "spendDayBefore": 0,
+      "spendMonth": 0,
       "messagesYesterday": 0,
       "messagesMonth": 15,
       "messagesSource": "group",
@@ -232,27 +2581,866 @@
       "msgDailyFrom": "2026-11-12",
       "groupName": "Гелиевые и воздушные шары ШарАрт Нижний Новгород",
       "groupMembers": 2171,
-      "campaignsCount": null,
-      "clicks7": [],
+      "campaignsCount": 17,
+      "clicks7": [
+        {
+          "date": "2026-12-19",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-20",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-21",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-22",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-23",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-24",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-25",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": true
+        }
+      ],
       "clicks7Total": {
         "clicks": 0,
         "spend": 0,
         "cpc": null
+      },
+      "dailyFrom": "2026-06-25",
+      "daily": {
+        "2026-06-26": {
+          "clicks": 1,
+          "spend": 180.25,
+          "shows": 393,
+          "goals": 0
+        },
+        "2026-06-27": {
+          "clicks": 9,
+          "spend": 293.66,
+          "shows": 797,
+          "goals": 0
+        },
+        "2026-06-28": {
+          "clicks": 3,
+          "spend": 300,
+          "shows": 1044,
+          "goals": 0
+        },
+        "2026-06-29": {
+          "clicks": 4,
+          "spend": 224.56,
+          "shows": 834,
+          "goals": 0
+        },
+        "2026-06-30": {
+          "clicks": 0,
+          "spend": 1.53,
+          "shows": 15,
+          "goals": 0
+        },
+        "2026-07-01": {
+          "clicks": 10,
+          "spend": 300,
+          "shows": 1350,
+          "goals": 0
+        },
+        "2026-07-02": {
+          "clicks": 6,
+          "spend": 300,
+          "shows": 1454,
+          "goals": 0
+        },
+        "2026-07-03": {
+          "clicks": 8,
+          "spend": 348.65,
+          "shows": 1070,
+          "goals": 0
+        },
+        "2026-07-04": {
+          "clicks": 7,
+          "spend": 375.07,
+          "shows": 1119,
+          "goals": 0
+        },
+        "2026-07-05": {
+          "clicks": 6,
+          "spend": 392.81,
+          "shows": 1145,
+          "goals": 0
+        },
+        "2026-07-06": {
+          "clicks": 0,
+          "spend": 278.16,
+          "shows": 1023,
+          "goals": 0
+        },
+        "2026-07-07": {
+          "clicks": 3,
+          "spend": 325.37,
+          "shows": 1220,
+          "goals": 0
+        },
+        "2026-07-08": {
+          "clicks": 8,
+          "spend": 297.9,
+          "shows": 1152,
+          "goals": 0
+        },
+        "2026-07-09": {
+          "clicks": 4,
+          "spend": 400,
+          "shows": 1019,
+          "goals": 0
+        },
+        "2026-07-10": {
+          "clicks": 7,
+          "spend": 300,
+          "shows": 1007,
+          "goals": 0
+        },
+        "2026-07-11": {
+          "clicks": 5,
+          "spend": 290.42,
+          "shows": 837,
+          "goals": 0
+        },
+        "2026-07-12": {
+          "clicks": 5,
+          "spend": 300,
+          "shows": 1239,
+          "goals": 0
+        },
+        "2026-07-13": {
+          "clicks": 0,
+          "spend": 26.55,
+          "shows": 136,
+          "goals": 0
+        },
+        "2026-07-14": {
+          "clicks": 8,
+          "spend": 293.99,
+          "shows": 1397,
+          "goals": 0
+        },
+        "2026-07-15": {
+          "clicks": 6,
+          "spend": 364.86,
+          "shows": 1260,
+          "goals": 0
+        },
+        "2026-07-16": {
+          "clicks": 3,
+          "spend": 235.84,
+          "shows": 1003,
+          "goals": 0
+        },
+        "2026-07-17": {
+          "clicks": 6,
+          "spend": 244.61,
+          "shows": 1075,
+          "goals": 0
+        },
+        "2026-07-18": {
+          "clicks": 6,
+          "spend": 225.01,
+          "shows": 941,
+          "goals": 0
+        },
+        "2026-07-19": {
+          "clicks": 5,
+          "spend": 266.19,
+          "shows": 1144,
+          "goals": 0
+        },
+        "2026-07-20": {
+          "clicks": 5,
+          "spend": 280.31,
+          "shows": 1489,
+          "goals": 0
+        },
+        "2026-07-21": {
+          "clicks": 4,
+          "spend": 191.04,
+          "shows": 442,
+          "goals": 0
+        },
+        "2026-07-22": {
+          "clicks": 8,
+          "spend": 239.18,
+          "shows": 1435,
+          "goals": 0
+        },
+        "2026-07-23": {
+          "clicks": 9,
+          "spend": 703.7,
+          "shows": 1245,
+          "goals": 0
+        },
+        "2026-07-24": {
+          "clicks": 7,
+          "spend": 741.62,
+          "shows": 1279,
+          "goals": 0
+        },
+        "2026-07-25": {
+          "clicks": 2,
+          "spend": 213.65,
+          "shows": 120,
+          "goals": 0
+        },
+        "2026-07-29": {
+          "clicks": 23,
+          "spend": 997.33,
+          "shows": 3987,
+          "goals": 1
+        },
+        "2026-07-30": {
+          "clicks": 5,
+          "spend": 325.19,
+          "shows": 879,
+          "goals": 0
+        },
+        "2026-07-31": {
+          "clicks": 3,
+          "spend": 177.48,
+          "shows": 592,
+          "goals": 0
+        },
+        "2026-08-01": {
+          "clicks": 9,
+          "spend": 601.26,
+          "shows": 2964,
+          "goals": 0
+        },
+        "2026-08-02": {
+          "clicks": 14,
+          "spend": 686.3,
+          "shows": 3662,
+          "goals": 0
+        },
+        "2026-08-03": {
+          "clicks": 9,
+          "spend": 640.02,
+          "shows": 3387,
+          "goals": 0
+        },
+        "2026-08-04": {
+          "clicks": 7,
+          "spend": 543.16,
+          "shows": 2045,
+          "goals": 0
+        },
+        "2026-08-05": {
+          "clicks": 14,
+          "spend": 551.85,
+          "shows": 2150,
+          "goals": 0
+        },
+        "2026-08-06": {
+          "clicks": 8,
+          "spend": 332.32,
+          "shows": 1879,
+          "goals": 0
+        },
+        "2026-08-07": {
+          "clicks": 0,
+          "spend": 95.79,
+          "shows": 459,
+          "goals": 0
+        },
+        "2026-08-08": {
+          "clicks": 9,
+          "spend": 689,
+          "shows": 2262,
+          "goals": 0
+        },
+        "2026-08-09": {
+          "clicks": 11,
+          "spend": 677.57,
+          "shows": 2212,
+          "goals": 0
+        },
+        "2026-08-10": {
+          "clicks": 15,
+          "spend": 766.69,
+          "shows": 2594,
+          "goals": 0
+        },
+        "2026-08-11": {
+          "clicks": 8,
+          "spend": 639.26,
+          "shows": 2427,
+          "goals": 0
+        },
+        "2026-08-12": {
+          "clicks": 11,
+          "spend": 615.97,
+          "shows": 2054,
+          "goals": 0
+        },
+        "2026-08-13": {
+          "clicks": 7,
+          "spend": 515.72,
+          "shows": 1635,
+          "goals": 0
+        },
+        "2026-08-15": {
+          "clicks": 8,
+          "spend": 327.67,
+          "shows": 1204,
+          "goals": 0
+        },
+        "2026-08-16": {
+          "clicks": 10,
+          "spend": 800,
+          "shows": 2650,
+          "goals": 0
+        },
+        "2026-08-17": {
+          "clicks": 17,
+          "spend": 792.06,
+          "shows": 2929,
+          "goals": 0
+        },
+        "2026-08-18": {
+          "clicks": 5,
+          "spend": 580.27,
+          "shows": 1714,
+          "goals": 0
+        },
+        "2026-08-19": {
+          "clicks": 2,
+          "spend": 168.41,
+          "shows": 434,
+          "goals": 0
+        },
+        "2026-08-20": {
+          "clicks": 7,
+          "spend": 236.6,
+          "shows": 750,
+          "goals": 0
+        },
+        "2026-08-21": {
+          "clicks": 3,
+          "spend": 500,
+          "shows": 323,
+          "goals": 0
+        },
+        "2026-08-22": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 731,
+          "goals": 0
+        },
+        "2026-08-23": {
+          "clicks": 3,
+          "spend": 500,
+          "shows": 642,
+          "goals": 0
+        },
+        "2026-08-24": {
+          "clicks": 1,
+          "spend": 140,
+          "shows": 823,
+          "goals": 0
+        },
+        "2026-08-25": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 389,
+          "goals": 0
+        },
+        "2026-08-26": {
+          "clicks": 3,
+          "spend": 500,
+          "shows": 181,
+          "goals": 0
+        },
+        "2026-08-27": {
+          "clicks": 3,
+          "spend": 412.79,
+          "shows": 211,
+          "goals": 0
+        },
+        "2026-08-28": {
+          "clicks": 2,
+          "spend": 42.19,
+          "shows": 18,
+          "goals": 0
+        },
+        "2026-09-01": {
+          "clicks": 3,
+          "spend": 286.82,
+          "shows": 423,
+          "goals": 0
+        },
+        "2026-09-02": {
+          "clicks": 1,
+          "spend": 200,
+          "shows": 519,
+          "goals": 0
+        },
+        "2026-09-03": {
+          "clicks": 3,
+          "spend": 500,
+          "shows": 187,
+          "goals": 0
+        },
+        "2026-09-04": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 481,
+          "goals": 0
+        },
+        "2026-09-05": {
+          "clicks": 3,
+          "spend": 500,
+          "shows": 663,
+          "goals": 0
+        },
+        "2026-09-06": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 363,
+          "goals": 0
+        },
+        "2026-09-07": {
+          "clicks": 2,
+          "spend": 400,
+          "shows": 537,
+          "goals": 0
+        },
+        "2026-09-08": {
+          "clicks": 4,
+          "spend": 500,
+          "shows": 452,
+          "goals": 0
+        },
+        "2026-09-09": {
+          "clicks": 4,
+          "spend": 500,
+          "shows": 298,
+          "goals": 0
+        },
+        "2026-09-10": {
+          "clicks": 2,
+          "spend": 400,
+          "shows": 448,
+          "goals": 0
+        },
+        "2026-09-11": {
+          "clicks": 4,
+          "spend": 500,
+          "shows": 567,
+          "goals": 0
+        },
+        "2026-09-12": {
+          "clicks": 2,
+          "spend": 340,
+          "shows": 637,
+          "goals": 0
+        },
+        "2026-09-13": {
+          "clicks": 2,
+          "spend": 400,
+          "shows": 342,
+          "goals": 0
+        },
+        "2026-09-14": {
+          "clicks": 1,
+          "spend": 78.09,
+          "shows": 9,
+          "goals": 0
+        },
+        "2026-09-17": {
+          "clicks": 9,
+          "spend": 411.65,
+          "shows": 2852,
+          "goals": 0
+        },
+        "2026-09-18": {
+          "clicks": 8,
+          "spend": 500,
+          "shows": 1601,
+          "goals": 0
+        },
+        "2026-09-19": {
+          "clicks": 18,
+          "spend": 937.61,
+          "shows": 2345,
+          "goals": 0
+        },
+        "2026-09-20": {
+          "clicks": 16,
+          "spend": 631.89,
+          "shows": 2885,
+          "goals": 0
+        },
+        "2026-09-21": {
+          "clicks": 11,
+          "spend": 489.91,
+          "shows": 1704,
+          "goals": 0
+        },
+        "2026-09-22": {
+          "clicks": 15,
+          "spend": 500,
+          "shows": 3888,
+          "goals": 0
+        },
+        "2026-09-23": {
+          "clicks": 15,
+          "spend": 478.33,
+          "shows": 1029,
+          "goals": 0
+        },
+        "2026-09-24": {
+          "clicks": 4,
+          "spend": 600,
+          "shows": 1073,
+          "goals": 0
+        },
+        "2026-09-25": {
+          "clicks": 7,
+          "spend": 594.07,
+          "shows": 1129,
+          "goals": 0
+        },
+        "2026-09-26": {
+          "clicks": 6,
+          "spend": 600,
+          "shows": 1274,
+          "goals": 0
+        },
+        "2026-09-27": {
+          "clicks": 8,
+          "spend": 600,
+          "shows": 1489,
+          "goals": 0
+        },
+        "2026-09-28": {
+          "clicks": 9,
+          "spend": 600,
+          "shows": 1504,
+          "goals": 1
+        },
+        "2026-09-29": {
+          "clicks": 6,
+          "spend": 600,
+          "shows": 1364,
+          "goals": 0
+        },
+        "2026-09-30": {
+          "clicks": 3,
+          "spend": 400,
+          "shows": 894,
+          "goals": 0
+        },
+        "2026-10-01": {
+          "clicks": 6,
+          "spend": 400,
+          "shows": 974,
+          "goals": 0
+        },
+        "2026-10-02": {
+          "clicks": 5,
+          "spend": 391.5,
+          "shows": 931,
+          "goals": 0
+        },
+        "2026-10-03": {
+          "clicks": 1,
+          "spend": 315.95,
+          "shows": 888,
+          "goals": 0
+        },
+        "2026-10-04": {
+          "clicks": 6,
+          "spend": 306.38,
+          "shows": 833,
+          "goals": 0
+        },
+        "2026-10-05": {
+          "clicks": 5,
+          "spend": 257.52,
+          "shows": 837,
+          "goals": 0
+        },
+        "2026-10-06": {
+          "clicks": 3,
+          "spend": 253.15,
+          "shows": 881,
+          "goals": 0
+        },
+        "2026-10-07": {
+          "clicks": 3,
+          "spend": 223.26,
+          "shows": 697,
+          "goals": 0
+        },
+        "2026-10-08": {
+          "clicks": 1,
+          "spend": 157.57,
+          "shows": 655,
+          "goals": 0
+        },
+        "2026-10-09": {
+          "clicks": 2,
+          "spend": 216.48,
+          "shows": 753,
+          "goals": 0
+        },
+        "2026-10-10": {
+          "clicks": 4,
+          "spend": 236.52,
+          "shows": 662,
+          "goals": 0
+        },
+        "2026-10-11": {
+          "clicks": 28,
+          "spend": 540.05,
+          "shows": 16367,
+          "goals": 0
+        },
+        "2026-10-12": {
+          "clicks": 18,
+          "spend": 793.88,
+          "shows": 7637,
+          "goals": 0
+        },
+        "2026-10-13": {
+          "clicks": 9,
+          "spend": 800,
+          "shows": 5725,
+          "goals": 0
+        },
+        "2026-10-14": {
+          "clicks": 14,
+          "spend": 1024.59,
+          "shows": 5821,
+          "goals": 0
+        },
+        "2026-10-15": {
+          "clicks": 16,
+          "spend": 1100,
+          "shows": 5145,
+          "goals": 0
+        },
+        "2026-10-16": {
+          "clicks": 13,
+          "spend": 741.65,
+          "shows": 3074,
+          "goals": 0
+        },
+        "2026-10-17": {
+          "clicks": 18,
+          "spend": 600,
+          "shows": 4197,
+          "goals": 0
+        },
+        "2026-10-18": {
+          "clicks": 23,
+          "spend": 600,
+          "shows": 7387,
+          "goals": 0
+        },
+        "2026-10-19": {
+          "clicks": 28,
+          "spend": 600,
+          "shows": 7445,
+          "goals": 0
+        },
+        "2026-10-20": {
+          "clicks": 18,
+          "spend": 600,
+          "shows": 4100,
+          "goals": 0
+        },
+        "2026-10-21": {
+          "clicks": 10,
+          "spend": 360.6,
+          "shows": 2029,
+          "goals": 0
+        },
+        "2026-10-22": {
+          "clicks": 15,
+          "spend": 300,
+          "shows": 1843,
+          "goals": 0
+        },
+        "2026-10-23": {
+          "clicks": 16,
+          "spend": 300,
+          "shows": 1743,
+          "goals": 0
+        },
+        "2026-10-24": {
+          "clicks": 15,
+          "spend": 300,
+          "shows": 1808,
+          "goals": 0
+        },
+        "2026-10-25": {
+          "clicks": 15,
+          "spend": 300,
+          "shows": 2045,
+          "goals": 0
+        },
+        "2026-10-26": {
+          "clicks": 14,
+          "spend": 300,
+          "shows": 2096,
+          "goals": 0
+        },
+        "2026-10-27": {
+          "clicks": 12,
+          "spend": 300,
+          "shows": 1776,
+          "goals": 0
+        },
+        "2026-10-28": {
+          "clicks": 7,
+          "spend": 300,
+          "shows": 1912,
+          "goals": 0
+        },
+        "2026-10-29": {
+          "clicks": 16,
+          "spend": 298.19,
+          "shows": 1989,
+          "goals": 0
+        },
+        "2026-10-30": {
+          "clicks": 10,
+          "spend": 300,
+          "shows": 1932,
+          "goals": 0
+        },
+        "2026-10-31": {
+          "clicks": 18,
+          "spend": 300,
+          "shows": 1724,
+          "goals": 0
+        },
+        "2026-11-01": {
+          "clicks": 13,
+          "spend": 300,
+          "shows": 2543,
+          "goals": 0
+        },
+        "2026-11-02": {
+          "clicks": 14,
+          "spend": 300,
+          "shows": 2592,
+          "goals": 0
+        },
+        "2026-11-03": {
+          "clicks": 12,
+          "spend": 300,
+          "shows": 2468,
+          "goals": 0
+        },
+        "2026-11-04": {
+          "clicks": 17,
+          "spend": 300,
+          "shows": 2272,
+          "goals": 0
+        },
+        "2026-11-05": {
+          "clicks": 18,
+          "spend": 300,
+          "shows": 2281,
+          "goals": 0
+        },
+        "2026-11-06": {
+          "clicks": 14,
+          "spend": 300,
+          "shows": 2121,
+          "goals": 0
+        },
+        "2026-11-07": {
+          "clicks": 8,
+          "spend": 300,
+          "shows": 2216,
+          "goals": 0
+        },
+        "2026-11-08": {
+          "clicks": 12,
+          "spend": 300,
+          "shows": 2563,
+          "goals": 0
+        },
+        "2026-11-09": {
+          "clicks": 16,
+          "spend": 300,
+          "shows": 2571,
+          "goals": 0
+        },
+        "2026-11-10": {
+          "clicks": 13,
+          "spend": 300,
+          "shows": 2480,
+          "goals": 0
+        },
+        "2026-11-11": {
+          "clicks": 16,
+          "spend": 300,
+          "shows": 2318,
+          "goals": 0
+        },
+        "2026-11-12": {
+          "clicks": 8,
+          "spend": 189.67,
+          "shows": 1625,
+          "goals": 0
+        }
       }
     },
     {
       "extId": 28571374,
       "name": "Адамович помор",
       "clientName": "Адамович",
-      "status": "error",
-      "statusNote": "fetch failed",
-      "lastSyncAt": "2026-12-25T10:38:26.492Z",
-      "balanceTotal": null,
-      "balanceReal": null,
-      "balanceBonus": null,
-      "spendYesterday": null,
-      "spendDayBefore": null,
-      "spendMonth": null,
+      "status": "ok",
+      "statusNote": null,
+      "lastSyncAt": "2026-12-25T18:24:07.106Z",
+      "balanceTotal": 1918.81,
+      "balanceReal": 1918.81,
+      "balanceBonus": 0,
+      "spendYesterday": 89.29,
+      "spendDayBefore": 0,
+      "spendMonth": 9027.38,
       "messagesYesterday": 6,
       "messagesMonth": 218,
       "messagesSource": "group",
@@ -302,17 +3490,910 @@
         "2026-12-22": 6,
         "2026-12-23": 5,
         "2026-12-24": 6,
-        "2026-12-25": 2
+        "2026-12-25": 4
       },
       "msgDailyFrom": "2026-11-10",
       "groupName": "Воздушные и гелиевые шары Архангельск. Доставка",
       "groupMembers": 6763,
-      "campaignsCount": null,
-      "clicks7": [],
+      "campaignsCount": 20,
+      "clicks7": [
+        {
+          "date": "2026-12-19",
+          "clicks": 12,
+          "spend": 420.49,
+          "cpc": 35.04083333333333,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-20",
+          "clicks": 7,
+          "spend": 461.89,
+          "cpc": 65.98428571428572,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-21",
+          "clicks": 15,
+          "spend": 500,
+          "cpc": 33.333333333333336,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-22",
+          "clicks": 15,
+          "spend": 373.84,
+          "cpc": 24.922666666666665,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-23",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-24",
+          "clicks": 4,
+          "spend": 89.29,
+          "cpc": 22.322499999999998,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-25",
+          "clicks": 14,
+          "spend": 485.81,
+          "cpc": 34.700714285714284,
+          "isToday": true
+        }
+      ],
       "clicks7Total": {
-        "clicks": 0,
-        "spend": 0,
-        "cpc": null
+        "clicks": 67,
+        "spend": 2331.32,
+        "cpc": 34.79582089552239
+      },
+      "dailyFrom": "2026-06-25",
+      "daily": {
+        "2026-06-25": {
+          "clicks": 25,
+          "spend": 500,
+          "shows": 5107,
+          "goals": 17
+        },
+        "2026-06-26": {
+          "clicks": 0,
+          "spend": 5.52,
+          "shows": 80,
+          "goals": 0
+        },
+        "2026-06-27": {
+          "clicks": 0,
+          "spend": 2.14,
+          "shows": 34,
+          "goals": 0
+        },
+        "2026-06-28": {
+          "clicks": 0,
+          "spend": 0.15,
+          "shows": 5,
+          "goals": 0
+        },
+        "2026-07-08": {
+          "clicks": 46,
+          "spend": 1329.8,
+          "shows": 16446,
+          "goals": 23
+        },
+        "2026-07-09": {
+          "clicks": 47,
+          "spend": 1170.2,
+          "shows": 13401,
+          "goals": 26
+        },
+        "2026-07-11": {
+          "clicks": 31,
+          "spend": 734.11,
+          "shows": 7828,
+          "goals": 11
+        },
+        "2026-07-12": {
+          "clicks": 42,
+          "spend": 881.93,
+          "shows": 14241,
+          "goals": 11
+        },
+        "2026-07-13": {
+          "clicks": 18,
+          "spend": 300,
+          "shows": 5262,
+          "goals": 15
+        },
+        "2026-07-14": {
+          "clicks": 23,
+          "spend": 300,
+          "shows": 4996,
+          "goals": 20
+        },
+        "2026-07-15": {
+          "clicks": 19,
+          "spend": 283.96,
+          "shows": 4284,
+          "goals": 19
+        },
+        "2026-07-18": {
+          "clicks": 24,
+          "spend": 600,
+          "shows": 6634,
+          "goals": 18
+        },
+        "2026-07-19": {
+          "clicks": 32,
+          "spend": 600,
+          "shows": 7889,
+          "goals": 30
+        },
+        "2026-07-20": {
+          "clicks": 23,
+          "spend": 600,
+          "shows": 8127,
+          "goals": 19
+        },
+        "2026-07-21": {
+          "clicks": 27,
+          "spend": 600,
+          "shows": 7549,
+          "goals": 24
+        },
+        "2026-07-22": {
+          "clicks": 3,
+          "spend": 100,
+          "shows": 1227,
+          "goals": 3
+        },
+        "2026-07-23": {
+          "clicks": 23,
+          "spend": 592.26,
+          "shows": 6425,
+          "goals": 20
+        },
+        "2026-07-24": {
+          "clicks": 39,
+          "spend": 600,
+          "shows": 7659,
+          "goals": 30
+        },
+        "2026-07-25": {
+          "clicks": 29,
+          "spend": 600,
+          "shows": 8306,
+          "goals": 28
+        },
+        "2026-07-26": {
+          "clicks": 29,
+          "spend": 600,
+          "shows": 8754,
+          "goals": 24
+        },
+        "2026-07-27": {
+          "clicks": 5,
+          "spend": 107.74,
+          "shows": 1832,
+          "goals": 5
+        },
+        "2026-07-29": {
+          "clicks": 20,
+          "spend": 600,
+          "shows": 7436,
+          "goals": 17
+        },
+        "2026-07-30": {
+          "clicks": 24,
+          "spend": 600,
+          "shows": 8130,
+          "goals": 18
+        },
+        "2026-07-31": {
+          "clicks": 22,
+          "spend": 600,
+          "shows": 8119,
+          "goals": 18
+        },
+        "2026-08-01": {
+          "clicks": 28,
+          "spend": 600,
+          "shows": 9760,
+          "goals": 25
+        },
+        "2026-08-02": {
+          "clicks": 28,
+          "spend": 600,
+          "shows": 10949,
+          "goals": 24
+        },
+        "2026-08-03": {
+          "clicks": 36,
+          "spend": 584.85,
+          "shows": 10082,
+          "goals": 29
+        },
+        "2026-08-04": {
+          "clicks": 40,
+          "spend": 600,
+          "shows": 8853,
+          "goals": 34
+        },
+        "2026-08-05": {
+          "clicks": 36,
+          "spend": 600,
+          "shows": 8375,
+          "goals": 28
+        },
+        "2026-08-06": {
+          "clicks": 7,
+          "spend": 215.15,
+          "shows": 3186,
+          "goals": 7
+        },
+        "2026-08-07": {
+          "clicks": 15,
+          "spend": 567.13,
+          "shows": 4672,
+          "goals": 13
+        },
+        "2026-08-08": {
+          "clicks": 27,
+          "spend": 600,
+          "shows": 7805,
+          "goals": 24
+        },
+        "2026-08-09": {
+          "clicks": 25,
+          "spend": 600,
+          "shows": 9043,
+          "goals": 22
+        },
+        "2026-08-10": {
+          "clicks": 27,
+          "spend": 600,
+          "shows": 9145,
+          "goals": 19
+        },
+        "2026-08-11": {
+          "clicks": 5,
+          "spend": 132.87,
+          "shows": 1832,
+          "goals": 5
+        },
+        "2026-08-13": {
+          "clicks": 15,
+          "spend": 248.65,
+          "shows": 2616,
+          "goals": 8
+        },
+        "2026-08-14": {
+          "clicks": 7,
+          "spend": 87.24,
+          "shows": 962,
+          "goals": 6
+        },
+        "2026-08-15": {
+          "clicks": 10,
+          "spend": 600,
+          "shows": 3944,
+          "goals": 8
+        },
+        "2026-08-16": {
+          "clicks": 31,
+          "spend": 600,
+          "shows": 7196,
+          "goals": 28
+        },
+        "2026-08-17": {
+          "clicks": 32,
+          "spend": 600,
+          "shows": 7252,
+          "goals": 22
+        },
+        "2026-08-18": {
+          "clicks": 15,
+          "spend": 364.12,
+          "shows": 4125,
+          "goals": 14
+        },
+        "2026-08-19": {
+          "clicks": 11,
+          "spend": 431.73,
+          "shows": 4529,
+          "goals": 11
+        },
+        "2026-08-20": {
+          "clicks": 27,
+          "spend": 600,
+          "shows": 6765,
+          "goals": 20
+        },
+        "2026-08-21": {
+          "clicks": 24,
+          "spend": 600,
+          "shows": 6872,
+          "goals": 19
+        },
+        "2026-08-22": {
+          "clicks": 26,
+          "spend": 600,
+          "shows": 6273,
+          "goals": 23
+        },
+        "2026-08-23": {
+          "clicks": 11,
+          "spend": 268.27,
+          "shows": 2816,
+          "goals": 11
+        },
+        "2026-08-25": {
+          "clicks": 22,
+          "spend": 480.21,
+          "shows": 4475,
+          "goals": 18
+        },
+        "2026-08-26": {
+          "clicks": 29,
+          "spend": 600,
+          "shows": 6556,
+          "goals": 23
+        },
+        "2026-08-27": {
+          "clicks": 19,
+          "spend": 600,
+          "shows": 5941,
+          "goals": 16
+        },
+        "2026-08-28": {
+          "clicks": 28,
+          "spend": 600,
+          "shows": 5508,
+          "goals": 19
+        },
+        "2026-08-29": {
+          "clicks": 13,
+          "spend": 219.79,
+          "shows": 1972,
+          "goals": 10
+        },
+        "2026-08-31": {
+          "clicks": 11,
+          "spend": 237.19,
+          "shows": 2825,
+          "goals": 9
+        },
+        "2026-09-01": {
+          "clicks": 32,
+          "spend": 599.82,
+          "shows": 9458,
+          "goals": 30
+        },
+        "2026-09-02": {
+          "clicks": 23,
+          "spend": 594.66,
+          "shows": 8315,
+          "goals": 21
+        },
+        "2026-09-03": {
+          "clicks": 38,
+          "spend": 750.95,
+          "shows": 8807,
+          "goals": 29
+        },
+        "2026-09-04": {
+          "clicks": 11,
+          "spend": 317.38,
+          "shows": 3163,
+          "goals": 7
+        },
+        "2026-09-05": {
+          "clicks": 23,
+          "spend": 653.45,
+          "shows": 6089,
+          "goals": 17
+        },
+        "2026-09-06": {
+          "clicks": 33,
+          "spend": 796.88,
+          "shows": 9548,
+          "goals": 19
+        },
+        "2026-09-07": {
+          "clicks": 19,
+          "spend": 600,
+          "shows": 7802,
+          "goals": 18
+        },
+        "2026-09-08": {
+          "clicks": 19,
+          "spend": 449.67,
+          "shows": 4371,
+          "goals": 8
+        },
+        "2026-09-09": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 1,
+          "goals": 0
+        },
+        "2026-09-11": {
+          "clicks": 12,
+          "spend": 488.55,
+          "shows": 4042,
+          "goals": 4
+        },
+        "2026-09-12": {
+          "clicks": 22,
+          "spend": 510,
+          "shows": 4560,
+          "goals": 11
+        },
+        "2026-09-13": {
+          "clicks": 19,
+          "spend": 510,
+          "shows": 5236,
+          "goals": 7
+        },
+        "2026-09-14": {
+          "clicks": 7,
+          "spend": 200,
+          "shows": 2833,
+          "goals": 6
+        },
+        "2026-09-15": {
+          "clicks": 12,
+          "spend": 199.18,
+          "shows": 2655,
+          "goals": 10
+        },
+        "2026-09-16": {
+          "clicks": 13,
+          "spend": 295.34,
+          "shows": 2913,
+          "goals": 6
+        },
+        "2026-09-17": {
+          "clicks": 7,
+          "spend": 296.93,
+          "shows": 2281,
+          "goals": 5
+        },
+        "2026-09-23": {
+          "clicks": 22,
+          "spend": 467.15,
+          "shows": 4858,
+          "goals": 20
+        },
+        "2026-09-24": {
+          "clicks": 22,
+          "spend": 560,
+          "shows": 5032,
+          "goals": 11
+        },
+        "2026-09-25": {
+          "clicks": 23,
+          "spend": 555.61,
+          "shows": 4592,
+          "goals": 11
+        },
+        "2026-09-26": {
+          "clicks": 20,
+          "spend": 560,
+          "shows": 4965,
+          "goals": 8
+        },
+        "2026-09-27": {
+          "clicks": 16,
+          "spend": 357.25,
+          "shows": 3366,
+          "goals": 11
+        },
+        "2026-10-01": {
+          "clicks": 6,
+          "spend": 101.75,
+          "shows": 1462,
+          "goals": 6
+        },
+        "2026-10-02": {
+          "clicks": 14,
+          "spend": 250,
+          "shows": 3667,
+          "goals": 12
+        },
+        "2026-10-03": {
+          "clicks": 13,
+          "spend": 250,
+          "shows": 3742,
+          "goals": 13
+        },
+        "2026-10-04": {
+          "clicks": 20,
+          "spend": 250,
+          "shows": 4031,
+          "goals": 14
+        },
+        "2026-10-05": {
+          "clicks": 12,
+          "spend": 250,
+          "shows": 3997,
+          "goals": 13
+        },
+        "2026-10-06": {
+          "clicks": 17,
+          "spend": 248.68,
+          "shows": 4057,
+          "goals": 17
+        },
+        "2026-10-07": {
+          "clicks": 12,
+          "spend": 530.11,
+          "shows": 5144,
+          "goals": 8
+        },
+        "2026-10-08": {
+          "clicks": 25,
+          "spend": 560,
+          "shows": 5964,
+          "goals": 14
+        },
+        "2026-10-09": {
+          "clicks": 4,
+          "spend": 59.45,
+          "shows": 572,
+          "goals": 2
+        },
+        "2026-10-11": {
+          "clicks": 12,
+          "spend": 200.17,
+          "shows": 2563,
+          "goals": 10
+        },
+        "2026-10-12": {
+          "clicks": 29,
+          "spend": 505.72,
+          "shows": 5546,
+          "goals": 22
+        },
+        "2026-10-13": {
+          "clicks": 13,
+          "spend": 560,
+          "shows": 5595,
+          "goals": 6
+        },
+        "2026-10-14": {
+          "clicks": 21,
+          "spend": 560,
+          "shows": 5111,
+          "goals": 10
+        },
+        "2026-10-15": {
+          "clicks": 16,
+          "spend": 560,
+          "shows": 4905,
+          "goals": 8
+        },
+        "2026-10-16": {
+          "clicks": 6,
+          "spend": 114.11,
+          "shows": 1006,
+          "goals": 4
+        },
+        "2026-10-22": {
+          "clicks": 3,
+          "spend": 197.9,
+          "shows": 1670,
+          "goals": 2
+        },
+        "2026-10-23": {
+          "clicks": 18,
+          "spend": 557.99,
+          "shows": 3946,
+          "goals": 8
+        },
+        "2026-10-24": {
+          "clicks": 24,
+          "spend": 560,
+          "shows": 4140,
+          "goals": 15
+        },
+        "2026-10-25": {
+          "clicks": 19,
+          "spend": 560,
+          "shows": 4902,
+          "goals": 7
+        },
+        "2026-10-26": {
+          "clicks": 10,
+          "spend": 250,
+          "shows": 3335,
+          "goals": 8
+        },
+        "2026-10-27": {
+          "clicks": 20,
+          "spend": 374.1,
+          "shows": 3049,
+          "goals": 14
+        },
+        "2026-11-02": {
+          "clicks": 6,
+          "spend": 172.32,
+          "shows": 1862,
+          "goals": 5
+        },
+        "2026-11-03": {
+          "clicks": 49,
+          "spend": 783.6,
+          "shows": 24258,
+          "goals": 9
+        },
+        "2026-11-04": {
+          "clicks": 49,
+          "spend": 860,
+          "shows": 11063,
+          "goals": 16
+        },
+        "2026-11-05": {
+          "clicks": 27,
+          "spend": 684.09,
+          "shows": 7694,
+          "goals": 7
+        },
+        "2026-11-06": {
+          "clicks": 27,
+          "spend": 522.53,
+          "shows": 5005,
+          "goals": 9
+        },
+        "2026-11-07": {
+          "clicks": 41,
+          "spend": 860,
+          "shows": 9411,
+          "goals": 10
+        },
+        "2026-11-08": {
+          "clicks": 25,
+          "spend": 860,
+          "shows": 9772,
+          "goals": 8
+        },
+        "2026-11-09": {
+          "clicks": 20,
+          "spend": 420.45,
+          "shows": 5725,
+          "goals": 12
+        },
+        "2026-11-10": {
+          "clicks": 27,
+          "spend": 550,
+          "shows": 6514,
+          "goals": 12
+        },
+        "2026-11-11": {
+          "clicks": 31,
+          "spend": 550,
+          "shows": 7020,
+          "goals": 13
+        },
+        "2026-11-12": {
+          "clicks": 17,
+          "spend": 431.1,
+          "shows": 4994,
+          "goals": 10
+        },
+        "2026-11-13": {
+          "clicks": 18,
+          "spend": 482.57,
+          "shows": 5273,
+          "goals": 14
+        },
+        "2026-11-14": {
+          "clicks": 13,
+          "spend": 323.34,
+          "shows": 3835,
+          "goals": 2
+        },
+        "2026-11-16": {
+          "clicks": 6,
+          "spend": 166.45,
+          "shows": 2283,
+          "goals": 2
+        },
+        "2026-11-17": {
+          "clicks": 25,
+          "spend": 550,
+          "shows": 7923,
+          "goals": 11
+        },
+        "2026-11-18": {
+          "clicks": 20,
+          "spend": 452.28,
+          "shows": 5433,
+          "goals": 7
+        },
+        "2026-11-19": {
+          "clicks": 13,
+          "spend": 495.74,
+          "shows": 4893,
+          "goals": 5
+        },
+        "2026-11-20": {
+          "clicks": 17,
+          "spend": 550,
+          "shows": 6364,
+          "goals": 7
+        },
+        "2026-11-21": {
+          "clicks": 24,
+          "spend": 285.54,
+          "shows": 3458,
+          "goals": 11
+        },
+        "2026-11-23": {
+          "clicks": 12,
+          "spend": 451.91,
+          "shows": 3610,
+          "goals": 0
+        },
+        "2026-11-24": {
+          "clicks": 16,
+          "spend": 610,
+          "shows": 5275,
+          "goals": 0
+        },
+        "2026-11-25": {
+          "clicks": 20,
+          "spend": 589.6,
+          "shows": 5162,
+          "goals": 0
+        },
+        "2026-11-26": {
+          "clicks": 12,
+          "spend": 596.78,
+          "shows": 6170,
+          "goals": 0
+        },
+        "2026-11-27": {
+          "clicks": 5,
+          "spend": 251.72,
+          "shows": 2519,
+          "goals": 0
+        },
+        "2026-11-29": {
+          "clicks": 1,
+          "spend": 46.54,
+          "shows": 383,
+          "goals": 0
+        },
+        "2026-11-30": {
+          "clicks": 7,
+          "spend": 300,
+          "shows": 4403,
+          "goals": 0
+        },
+        "2026-12-01": {
+          "clicks": 17,
+          "spend": 427.82,
+          "shows": 6919,
+          "goals": 0
+        },
+        "2026-12-02": {
+          "clicks": 16,
+          "spend": 566.48,
+          "shows": 6988,
+          "goals": 0
+        },
+        "2026-12-03": {
+          "clicks": 14,
+          "spend": 510.29,
+          "shows": 7126,
+          "goals": 0
+        },
+        "2026-12-04": {
+          "clicks": 9,
+          "spend": 524.04,
+          "shows": 5905,
+          "goals": 0
+        },
+        "2026-12-05": {
+          "clicks": 5,
+          "spend": 124.82,
+          "shows": 1455,
+          "goals": 0
+        },
+        "2026-12-07": {
+          "clicks": 4,
+          "spend": 299.44,
+          "shows": 5200,
+          "goals": 1
+        },
+        "2026-12-08": {
+          "clicks": 10,
+          "spend": 335.75,
+          "shows": 5546,
+          "goals": 0
+        },
+        "2026-12-09": {
+          "clicks": 11,
+          "spend": 432.16,
+          "shows": 4497,
+          "goals": 1
+        },
+        "2026-12-10": {
+          "clicks": 6,
+          "spend": 479.47,
+          "shows": 4595,
+          "goals": 0
+        },
+        "2026-12-11": {
+          "clicks": 10,
+          "spend": 416,
+          "shows": 4405,
+          "goals": 0
+        },
+        "2026-12-12": {
+          "clicks": 8,
+          "spend": 399.86,
+          "shows": 4863,
+          "goals": 0
+        },
+        "2026-12-13": {
+          "clicks": 2,
+          "spend": 137.31,
+          "shows": 1465,
+          "goals": 0
+        },
+        "2026-12-17": {
+          "clicks": 12,
+          "spend": 312.98,
+          "shows": 3640,
+          "goals": 1
+        },
+        "2026-12-18": {
+          "clicks": 17,
+          "spend": 430.81,
+          "shows": 4804,
+          "goals": 0
+        },
+        "2026-12-19": {
+          "clicks": 12,
+          "spend": 420.49,
+          "shows": 4988,
+          "goals": 0
+        },
+        "2026-12-20": {
+          "clicks": 7,
+          "spend": 461.89,
+          "shows": 5426,
+          "goals": 3
+        },
+        "2026-12-21": {
+          "clicks": 15,
+          "spend": 500,
+          "shows": 4596,
+          "goals": 16
+        },
+        "2026-12-22": {
+          "clicks": 15,
+          "spend": 373.84,
+          "shows": 3513,
+          "goals": 15
+        },
+        "2026-12-24": {
+          "clicks": 4,
+          "spend": 89.29,
+          "shows": 938,
+          "goals": 4
+        },
+        "2026-12-25": {
+          "clicks": 14,
+          "spend": 485.81,
+          "shows": 4760,
+          "goals": 11
+        }
       }
     },
     {
@@ -375,7 +4456,7 @@
         "2026-12-22": 2,
         "2026-12-23": 2,
         "2026-12-24": 3,
-        "2026-12-25": 2
+        "2026-12-25": 3
       },
       "msgDailyFrom": "2026-11-10",
       "groupName": "Доставка воздушных и гелиевых шаров Архангельск",
@@ -450,11 +4531,11 @@
         "2026-12-22": 4,
         "2026-12-23": 6,
         "2026-12-24": 6,
-        "2026-12-25": 5
+        "2026-12-25": 8
       },
       "msgDailyFrom": "2026-11-10",
       "groupName": "Воздух Пермь. Воздушные шары. Доставка",
-      "groupMembers": 7363,
+      "groupMembers": 7364,
       "campaignsCount": null,
       "clicks7": [],
       "clicks7Total": {
@@ -467,15 +4548,15 @@
       "extId": 23685298,
       "name": "Праздник Сказка",
       "clientName": "Праздник Сказка — Пантюшкина",
-      "status": "error",
-      "statusNote": "fetch failed",
-      "lastSyncAt": "2026-12-25T10:38:36.985Z",
-      "balanceTotal": null,
-      "balanceReal": null,
-      "balanceBonus": null,
-      "spendYesterday": null,
-      "spendDayBefore": null,
-      "spendMonth": null,
+      "status": "ok",
+      "statusNote": null,
+      "lastSyncAt": "2026-12-25T18:24:10.121Z",
+      "balanceTotal": 0,
+      "balanceReal": 0,
+      "balanceBonus": 0,
+      "spendYesterday": 0,
+      "spendDayBefore": 0,
+      "spendMonth": 5945,
       "messagesYesterday": 6,
       "messagesMonth": 155,
       "messagesSource": "group",
@@ -530,27 +4611,548 @@
       "msgDailyFrom": "2026-11-10",
       "groupName": "«Праздник-сказка». Воздушные шары. Миасс",
       "groupMembers": 7451,
-      "campaignsCount": null,
-      "clicks7": [],
+      "campaignsCount": 37,
+      "clicks7": [
+        {
+          "date": "2026-12-19",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-20",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-21",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-22",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-23",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-24",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-25",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": true
+        }
+      ],
       "clicks7Total": {
         "clicks": 0,
         "spend": 0,
         "cpc": null
+      },
+      "dailyFrom": "2026-06-25",
+      "daily": {
+        "2026-09-24": {
+          "clicks": 7,
+          "spend": 136.48,
+          "shows": 3536,
+          "goals": 5
+        },
+        "2026-09-25": {
+          "clicks": 14,
+          "spend": 377.39,
+          "shows": 3156,
+          "goals": 7
+        },
+        "2026-09-26": {
+          "clicks": 18,
+          "spend": 579.73,
+          "shows": 4077,
+          "goals": 9
+        },
+        "2026-09-27": {
+          "clicks": 22,
+          "spend": 604.61,
+          "shows": 5420,
+          "goals": 10
+        },
+        "2026-09-28": {
+          "clicks": 23,
+          "spend": 611.03,
+          "shows": 7499,
+          "goals": 12
+        },
+        "2026-09-29": {
+          "clicks": 24,
+          "spend": 631.36,
+          "shows": 6711,
+          "goals": 13
+        },
+        "2026-09-30": {
+          "clicks": 18,
+          "spend": 605.28,
+          "shows": 6748,
+          "goals": 10
+        },
+        "2026-10-01": {
+          "clicks": 22,
+          "spend": 616.72,
+          "shows": 8482,
+          "goals": 8
+        },
+        "2026-10-02": {
+          "clicks": 18,
+          "spend": 627.7,
+          "shows": 8835,
+          "goals": 7
+        },
+        "2026-10-03": {
+          "clicks": 23,
+          "spend": 639.56,
+          "shows": 9424,
+          "goals": 10
+        },
+        "2026-10-04": {
+          "clicks": 27,
+          "spend": 624.94,
+          "shows": 11434,
+          "goals": 9
+        },
+        "2026-10-05": {
+          "clicks": 33,
+          "spend": 624.8,
+          "shows": 10969,
+          "goals": 8
+        },
+        "2026-10-06": {
+          "clicks": 30,
+          "spend": 624.03,
+          "shows": 11419,
+          "goals": 11
+        },
+        "2026-10-07": {
+          "clicks": 19,
+          "spend": 631.75,
+          "shows": 10101,
+          "goals": 5
+        },
+        "2026-10-08": {
+          "clicks": 27,
+          "spend": 685.84,
+          "shows": 10744,
+          "goals": 3
+        },
+        "2026-10-09": {
+          "clicks": 31,
+          "spend": 927.23,
+          "shows": 9950,
+          "goals": 9
+        },
+        "2026-10-10": {
+          "clicks": 26,
+          "spend": 702.51,
+          "shows": 8958,
+          "goals": 6
+        },
+        "2026-10-11": {
+          "clicks": 19,
+          "spend": 557.56,
+          "shows": 9468,
+          "goals": 0
+        },
+        "2026-10-12": {
+          "clicks": 18,
+          "spend": 435.94,
+          "shows": 10422,
+          "goals": 0
+        },
+        "2026-10-13": {
+          "clicks": 19,
+          "spend": 526.8,
+          "shows": 9082,
+          "goals": 1
+        },
+        "2026-10-14": {
+          "clicks": 22,
+          "spend": 554.64,
+          "shows": 8146,
+          "goals": 2
+        },
+        "2026-10-15": {
+          "clicks": 20,
+          "spend": 543.22,
+          "shows": 6708,
+          "goals": 4
+        },
+        "2026-10-16": {
+          "clicks": 10,
+          "spend": 475.39,
+          "shows": 5643,
+          "goals": 1
+        },
+        "2026-10-17": {
+          "clicks": 12,
+          "spend": 500.92,
+          "shows": 6918,
+          "goals": 0
+        },
+        "2026-10-18": {
+          "clicks": 14,
+          "spend": 539.71,
+          "shows": 7689,
+          "goals": 0
+        },
+        "2026-10-19": {
+          "clicks": 10,
+          "spend": 287.23,
+          "shows": 6849,
+          "goals": 0
+        },
+        "2026-10-20": {
+          "clicks": 7,
+          "spend": 487.57,
+          "shows": 6104,
+          "goals": 1
+        },
+        "2026-10-21": {
+          "clicks": 14,
+          "spend": 566.32,
+          "shows": 4056,
+          "goals": 2
+        },
+        "2026-10-22": {
+          "clicks": 5,
+          "spend": 637.8,
+          "shows": 1933,
+          "goals": 3
+        },
+        "2026-10-23": {
+          "clicks": 13,
+          "spend": 602.88,
+          "shows": 2596,
+          "goals": 3
+        },
+        "2026-10-24": {
+          "clicks": 14,
+          "spend": 691.33,
+          "shows": 3984,
+          "goals": 1
+        },
+        "2026-10-25": {
+          "clicks": 11,
+          "spend": 687.2,
+          "shows": 4883,
+          "goals": 0
+        },
+        "2026-10-26": {
+          "clicks": 4,
+          "spend": 94.06,
+          "shows": 139,
+          "goals": 3
+        },
+        "2026-10-27": {
+          "clicks": 0,
+          "spend": 100,
+          "shows": 144,
+          "goals": 0
+        },
+        "2026-10-28": {
+          "clicks": 0,
+          "spend": 88.73,
+          "shows": 161,
+          "goals": 0
+        },
+        "2026-10-29": {
+          "clicks": 14,
+          "spend": 650.81,
+          "shows": 3474,
+          "goals": 1
+        },
+        "2026-10-30": {
+          "clicks": 6,
+          "spend": 664.67,
+          "shows": 3222,
+          "goals": 0
+        },
+        "2026-10-31": {
+          "clicks": 11,
+          "spend": 700,
+          "shows": 3758,
+          "goals": 0
+        },
+        "2026-11-01": {
+          "clicks": 18,
+          "spend": 684.45,
+          "shows": 5399,
+          "goals": 0
+        },
+        "2026-11-02": {
+          "clicks": 3,
+          "spend": 95.97,
+          "shows": 173,
+          "goals": 1
+        },
+        "2026-11-03": {
+          "clicks": 0,
+          "spend": 95.99,
+          "shows": 141,
+          "goals": 0
+        },
+        "2026-11-04": {
+          "clicks": 2,
+          "spend": 85.33,
+          "shows": 104,
+          "goals": 1
+        },
+        "2026-11-05": {
+          "clicks": 2,
+          "spend": 84.06,
+          "shows": 69,
+          "goals": 2
+        },
+        "2026-11-06": {
+          "clicks": 1,
+          "spend": 87.91,
+          "shows": 81,
+          "goals": 1
+        },
+        "2026-11-07": {
+          "clicks": 0,
+          "spend": 92.08,
+          "shows": 67,
+          "goals": 0
+        },
+        "2026-11-08": {
+          "clicks": 1,
+          "spend": 96.24,
+          "shows": 70,
+          "goals": 1
+        },
+        "2026-11-09": {
+          "clicks": 0,
+          "spend": 83.29,
+          "shows": 57,
+          "goals": 0
+        },
+        "2026-11-10": {
+          "clicks": 0,
+          "spend": 77.89,
+          "shows": 68,
+          "goals": 0
+        },
+        "2026-11-11": {
+          "clicks": 2,
+          "spend": 512.86,
+          "shows": 546,
+          "goals": 1
+        },
+        "2026-11-12": {
+          "clicks": 2,
+          "spend": 471.62,
+          "shows": 550,
+          "goals": 0
+        },
+        "2026-11-13": {
+          "clicks": 28,
+          "spend": 701.01,
+          "shows": 8578,
+          "goals": 20
+        },
+        "2026-11-14": {
+          "clicks": 35,
+          "spend": 700,
+          "shows": 9154,
+          "goals": 21
+        },
+        "2026-11-15": {
+          "clicks": 26,
+          "spend": 697.04,
+          "shows": 10408,
+          "goals": 11
+        },
+        "2026-11-16": {
+          "clicks": 28,
+          "spend": 695.23,
+          "shows": 10229,
+          "goals": 18
+        },
+        "2026-11-17": {
+          "clicks": 20,
+          "spend": 397.48,
+          "shows": 5082,
+          "goals": 17
+        },
+        "2026-11-18": {
+          "clicks": 13,
+          "spend": 393.36,
+          "shows": 4719,
+          "goals": 12
+        },
+        "2026-11-19": {
+          "clicks": 20,
+          "spend": 373.73,
+          "shows": 4542,
+          "goals": 14
+        },
+        "2026-11-20": {
+          "clicks": 20,
+          "spend": 398.97,
+          "shows": 4271,
+          "goals": 18
+        },
+        "2026-11-21": {
+          "clicks": 13,
+          "spend": 400,
+          "shows": 4264,
+          "goals": 10
+        },
+        "2026-11-22": {
+          "clicks": 5,
+          "spend": 399.29,
+          "shows": 4542,
+          "goals": 4
+        },
+        "2026-11-23": {
+          "clicks": 21,
+          "spend": 392.82,
+          "shows": 4471,
+          "goals": 16
+        },
+        "2026-11-24": {
+          "clicks": 13,
+          "spend": 394.61,
+          "shows": 4053,
+          "goals": 9
+        },
+        "2026-11-25": {
+          "clicks": 13,
+          "spend": 390.99,
+          "shows": 4234,
+          "goals": 13
+        },
+        "2026-11-26": {
+          "clicks": 17,
+          "spend": 397.48,
+          "shows": 4063,
+          "goals": 14
+        },
+        "2026-11-27": {
+          "clicks": 8,
+          "spend": 156.54,
+          "shows": 1352,
+          "goals": 7
+        },
+        "2026-12-06": {
+          "clicks": 18,
+          "spend": 388.9,
+          "shows": 3607,
+          "goals": 16
+        },
+        "2026-12-07": {
+          "clicks": 16,
+          "spend": 397.24,
+          "shows": 4239,
+          "goals": 14
+        },
+        "2026-12-08": {
+          "clicks": 12,
+          "spend": 388.67,
+          "shows": 3819,
+          "goals": 11
+        },
+        "2026-12-09": {
+          "clicks": 14,
+          "spend": 396.54,
+          "shows": 3392,
+          "goals": 14
+        },
+        "2026-12-10": {
+          "clicks": 19,
+          "spend": 394.62,
+          "shows": 3508,
+          "goals": 15
+        },
+        "2026-12-11": {
+          "clicks": 12,
+          "spend": 400,
+          "shows": 3412,
+          "goals": 11
+        },
+        "2026-12-12": {
+          "clicks": 16,
+          "spend": 400,
+          "shows": 3792,
+          "goals": 15
+        },
+        "2026-12-13": {
+          "clicks": 14,
+          "spend": 397.24,
+          "shows": 3938,
+          "goals": 14
+        },
+        "2026-12-14": {
+          "clicks": 12,
+          "spend": 393.55,
+          "shows": 3910,
+          "goals": 11
+        },
+        "2026-12-15": {
+          "clicks": 12,
+          "spend": 397.27,
+          "shows": 3794,
+          "goals": 11
+        },
+        "2026-12-16": {
+          "clicks": 22,
+          "spend": 396.9,
+          "shows": 3995,
+          "goals": 20
+        },
+        "2026-12-17": {
+          "clicks": 6,
+          "spend": 391.96,
+          "shows": 4176,
+          "goals": 6
+        },
+        "2026-12-18": {
+          "clicks": 4,
+          "spend": 257.1,
+          "shows": 2505,
+          "goals": 3
+        }
       }
     },
     {
       "extId": 15957290,
       "name": "Геннадий Шаров",
       "clientName": "Геннадий Шаров",
-      "status": "error",
-      "statusNote": "fetch failed",
-      "lastSyncAt": "2026-12-25T10:38:47.477Z",
-      "balanceTotal": null,
-      "balanceReal": null,
-      "balanceBonus": null,
-      "spendYesterday": null,
-      "spendDayBefore": null,
-      "spendMonth": null,
+      "status": "ok",
+      "statusNote": null,
+      "lastSyncAt": "2026-12-25T18:24:13.086Z",
+      "balanceTotal": 0,
+      "balanceReal": 0,
+      "balanceBonus": 0,
+      "spendYesterday": 450.86,
+      "spendDayBefore": 546.9,
+      "spendMonth": 8195.59,
       "messagesYesterday": 4,
       "messagesMonth": 115,
       "messagesSource": "group",
@@ -599,17 +5201,850 @@
         "2026-12-22": 5,
         "2026-12-23": 6,
         "2026-12-24": 4,
-        "2026-12-25": 2
+        "2026-12-25": 3
       },
       "msgDailyFrom": "2026-11-10",
       "groupName": "Воздушные шары гелиевые Тамбов ПроШары",
       "groupMembers": 5021,
-      "campaignsCount": null,
-      "clicks7": [],
+      "campaignsCount": 27,
+      "clicks7": [
+        {
+          "date": "2026-12-19",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-20",
+          "clicks": 0,
+          "spend": 0,
+          "cpc": null,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-21",
+          "clicks": 8,
+          "spend": 303.49,
+          "cpc": 37.93625,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-22",
+          "clicks": 8,
+          "spend": 623.31,
+          "cpc": 77.91375,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-23",
+          "clicks": 13,
+          "spend": 546.9,
+          "cpc": 42.06923076923077,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-24",
+          "clicks": 9,
+          "spend": 450.86,
+          "cpc": 50.095555555555556,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-25",
+          "clicks": 1,
+          "spend": 75.44,
+          "cpc": 75.44,
+          "isToday": true
+        }
+      ],
       "clicks7Total": {
-        "clicks": 0,
-        "spend": 0,
-        "cpc": null
+        "clicks": 39,
+        "spend": 2000,
+        "cpc": 51.282051282051285
+      },
+      "dailyFrom": "2026-06-25",
+      "daily": {
+        "2026-06-25": {
+          "clicks": 0,
+          "spend": 1.53,
+          "shows": 4,
+          "goals": 0
+        },
+        "2026-07-02": {
+          "clicks": 13,
+          "spend": 356.6,
+          "shows": 1332,
+          "goals": 0
+        },
+        "2026-07-03": {
+          "clicks": 9,
+          "spend": 428.13,
+          "shows": 1461,
+          "goals": 0
+        },
+        "2026-07-04": {
+          "clicks": 23,
+          "spend": 663.64,
+          "shows": 6246,
+          "goals": 0
+        },
+        "2026-07-05": {
+          "clicks": 24,
+          "spend": 918.75,
+          "shows": 6933,
+          "goals": 1
+        },
+        "2026-07-06": {
+          "clicks": 13,
+          "spend": 178.94,
+          "shows": 1803,
+          "goals": 0
+        },
+        "2026-07-07": {
+          "clicks": 4,
+          "spend": 180.49,
+          "shows": 924,
+          "goals": 0
+        },
+        "2026-07-08": {
+          "clicks": 18,
+          "spend": 887.99,
+          "shows": 6606,
+          "goals": 0
+        },
+        "2026-07-09": {
+          "clicks": 29,
+          "spend": 863.28,
+          "shows": 6794,
+          "goals": 0
+        },
+        "2026-07-10": {
+          "clicks": 1,
+          "spend": 68.25,
+          "shows": 529,
+          "goals": 0
+        },
+        "2026-07-12": {
+          "clicks": 19,
+          "spend": 527.81,
+          "shows": 6654,
+          "goals": 0
+        },
+        "2026-07-13": {
+          "clicks": 26,
+          "spend": 594.9,
+          "shows": 9869,
+          "goals": 0
+        },
+        "2026-07-14": {
+          "clicks": 25,
+          "spend": 600,
+          "shows": 7772,
+          "goals": 0
+        },
+        "2026-07-15": {
+          "clicks": 11,
+          "spend": 277.29,
+          "shows": 4442,
+          "goals": 0
+        },
+        "2026-07-16": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 1,
+          "goals": 0
+        },
+        "2026-07-19": {
+          "clicks": 12,
+          "spend": 555.09,
+          "shows": 2524,
+          "goals": 0
+        },
+        "2026-07-20": {
+          "clicks": 24,
+          "spend": 599.3,
+          "shows": 3296,
+          "goals": 2
+        },
+        "2026-07-21": {
+          "clicks": 22,
+          "spend": 600,
+          "shows": 3270,
+          "goals": 0
+        },
+        "2026-07-22": {
+          "clicks": 11,
+          "spend": 245.61,
+          "shows": 1480,
+          "goals": 0
+        },
+        "2026-07-28": {
+          "clicks": 16,
+          "spend": 427.2,
+          "shows": 2846,
+          "goals": 0
+        },
+        "2026-07-29": {
+          "clicks": 36,
+          "spend": 885.2,
+          "shows": 6616,
+          "goals": 2
+        },
+        "2026-07-30": {
+          "clicks": 22,
+          "spend": 687.6,
+          "shows": 4741,
+          "goals": 0
+        },
+        "2026-08-03": {
+          "clicks": 18,
+          "spend": 417.61,
+          "shows": 3296,
+          "goals": 1
+        },
+        "2026-08-04": {
+          "clicks": 27,
+          "spend": 796.07,
+          "shows": 5843,
+          "goals": 0
+        },
+        "2026-08-05": {
+          "clicks": 29,
+          "spend": 785.71,
+          "shows": 5438,
+          "goals": 0
+        },
+        "2026-08-06": {
+          "clicks": 23,
+          "spend": 700.61,
+          "shows": 4989,
+          "goals": 0
+        },
+        "2026-08-07": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 13,
+          "goals": 0
+        },
+        "2026-08-10": {
+          "clicks": 12,
+          "spend": 496.54,
+          "shows": 1297,
+          "goals": 0
+        },
+        "2026-08-11": {
+          "clicks": 9,
+          "spend": 489.48,
+          "shows": 1282,
+          "goals": 0
+        },
+        "2026-08-12": {
+          "clicks": 5,
+          "spend": 457.5,
+          "shows": 1529,
+          "goals": 0
+        },
+        "2026-08-13": {
+          "clicks": 10,
+          "spend": 387.03,
+          "shows": 1297,
+          "goals": 0
+        },
+        "2026-08-14": {
+          "clicks": 3,
+          "spend": 169.45,
+          "shows": 679,
+          "goals": 0
+        },
+        "2026-08-15": {
+          "clicks": 25,
+          "spend": 893.42,
+          "shows": 4771,
+          "goals": 0
+        },
+        "2026-08-16": {
+          "clicks": 20,
+          "spend": 625.73,
+          "shows": 4750,
+          "goals": 0
+        },
+        "2026-08-17": {
+          "clicks": 17,
+          "spend": 480.85,
+          "shows": 3993,
+          "goals": 0
+        },
+        "2026-08-20": {
+          "clicks": 0,
+          "spend": 0.02,
+          "shows": 1,
+          "goals": 0
+        },
+        "2026-08-21": {
+          "clicks": 24,
+          "spend": 800,
+          "shows": 6835,
+          "goals": 0
+        },
+        "2026-08-22": {
+          "clicks": 33,
+          "spend": 800,
+          "shows": 6926,
+          "goals": 0
+        },
+        "2026-08-23": {
+          "clicks": 13,
+          "spend": 399.98,
+          "shows": 3830,
+          "goals": 0
+        },
+        "2026-08-25": {
+          "clicks": 26,
+          "spend": 589.66,
+          "shows": 4632,
+          "goals": 0
+        },
+        "2026-08-26": {
+          "clicks": 22,
+          "spend": 756.73,
+          "shows": 8161,
+          "goals": 0
+        },
+        "2026-08-27": {
+          "clicks": 23,
+          "spend": 653.6,
+          "shows": 6607,
+          "goals": 0
+        },
+        "2026-09-01": {
+          "clicks": 0,
+          "spend": 0.01,
+          "shows": 23,
+          "goals": 0
+        },
+        "2026-09-02": {
+          "clicks": 9,
+          "spend": 279.52,
+          "shows": 1716,
+          "goals": 0
+        },
+        "2026-09-03": {
+          "clicks": 13,
+          "spend": 496.7,
+          "shows": 3662,
+          "goals": 0
+        },
+        "2026-09-04": {
+          "clicks": 15,
+          "spend": 496.04,
+          "shows": 3454,
+          "goals": 0
+        },
+        "2026-09-05": {
+          "clicks": 18,
+          "spend": 500,
+          "shows": 3013,
+          "goals": 0
+        },
+        "2026-09-06": {
+          "clicks": 13,
+          "spend": 492.72,
+          "shows": 3807,
+          "goals": 0
+        },
+        "2026-09-07": {
+          "clicks": 5,
+          "spend": 435.01,
+          "shows": 3351,
+          "goals": 0
+        },
+        "2026-09-08": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 5,
+          "goals": 0
+        },
+        "2026-09-13": {
+          "clicks": 13,
+          "spend": 387.88,
+          "shows": 2786,
+          "goals": 0
+        },
+        "2026-09-14": {
+          "clicks": 22,
+          "spend": 508.63,
+          "shows": 6768,
+          "goals": 0
+        },
+        "2026-09-15": {
+          "clicks": 31,
+          "spend": 887.97,
+          "shows": 11377,
+          "goals": 1
+        },
+        "2026-09-16": {
+          "clicks": 8,
+          "spend": 215.51,
+          "shows": 2258,
+          "goals": 0
+        },
+        "2026-09-17": {
+          "clicks": 34,
+          "spend": 783.65,
+          "shows": 8332,
+          "goals": 0
+        },
+        "2026-09-18": {
+          "clicks": 30,
+          "spend": 757.58,
+          "shows": 8665,
+          "goals": 0
+        },
+        "2026-09-19": {
+          "clicks": 19,
+          "spend": 458.78,
+          "shows": 6972,
+          "goals": 0
+        },
+        "2026-09-25": {
+          "clicks": 7,
+          "spend": 172.4,
+          "shows": 1997,
+          "goals": 0
+        },
+        "2026-09-26": {
+          "clicks": 13,
+          "spend": 495.86,
+          "shows": 5803,
+          "goals": 0
+        },
+        "2026-09-27": {
+          "clicks": 16,
+          "spend": 481.11,
+          "shows": 6909,
+          "goals": 0
+        },
+        "2026-09-28": {
+          "clicks": 11,
+          "spend": 427.7,
+          "shows": 7382,
+          "goals": 0
+        },
+        "2026-09-29": {
+          "clicks": 19,
+          "spend": 422.92,
+          "shows": 7065,
+          "goals": 0
+        },
+        "2026-09-30": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 39,
+          "goals": 0
+        },
+        "2026-10-01": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 9,
+          "goals": 0
+        },
+        "2026-10-02": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 6,
+          "goals": 0
+        },
+        "2026-10-03": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 5,
+          "goals": 0
+        },
+        "2026-10-05": {
+          "clicks": 1,
+          "spend": 0,
+          "shows": 11,
+          "goals": 0
+        },
+        "2026-10-06": {
+          "clicks": 2,
+          "spend": 14.78,
+          "shows": 1096,
+          "goals": 0
+        },
+        "2026-10-07": {
+          "clicks": 25,
+          "spend": 600,
+          "shows": 9143,
+          "goals": 2
+        },
+        "2026-10-08": {
+          "clicks": 18,
+          "spend": 600,
+          "shows": 9889,
+          "goals": 0
+        },
+        "2026-10-09": {
+          "clicks": 27,
+          "spend": 597.65,
+          "shows": 7600,
+          "goals": 0
+        },
+        "2026-10-10": {
+          "clicks": 20,
+          "spend": 600,
+          "shows": 6668,
+          "goals": 1
+        },
+        "2026-10-11": {
+          "clicks": 10,
+          "spend": 387.56,
+          "shows": 5983,
+          "goals": 0
+        },
+        "2026-10-13": {
+          "clicks": 12,
+          "spend": 338.42,
+          "shows": 6947,
+          "goals": 0
+        },
+        "2026-10-14": {
+          "clicks": 7,
+          "spend": 500,
+          "shows": 4672,
+          "goals": 0
+        },
+        "2026-10-15": {
+          "clicks": 4,
+          "spend": 500,
+          "shows": 3561,
+          "goals": 0
+        },
+        "2026-10-16": {
+          "clicks": 10,
+          "spend": 500,
+          "shows": 3670,
+          "goals": 0
+        },
+        "2026-10-17": {
+          "clicks": 5,
+          "spend": 161.58,
+          "shows": 1253,
+          "goals": 0
+        },
+        "2026-10-22": {
+          "clicks": 10,
+          "spend": 345.46,
+          "shows": 3078,
+          "goals": 0
+        },
+        "2026-10-23": {
+          "clicks": 28,
+          "spend": 587.04,
+          "shows": 6174,
+          "goals": 0
+        },
+        "2026-10-24": {
+          "clicks": 25,
+          "spend": 600,
+          "shows": 6834,
+          "goals": 0
+        },
+        "2026-10-25": {
+          "clicks": 15,
+          "spend": 467.51,
+          "shows": 6260,
+          "goals": 0
+        },
+        "2026-10-28": {
+          "clicks": 23,
+          "spend": 516.13,
+          "shows": 6490,
+          "goals": 0
+        },
+        "2026-10-29": {
+          "clicks": 24,
+          "spend": 600,
+          "shows": 7087,
+          "goals": 0
+        },
+        "2026-10-30": {
+          "clicks": 19,
+          "spend": 592.25,
+          "shows": 7090,
+          "goals": 0
+        },
+        "2026-10-31": {
+          "clicks": 13,
+          "spend": 291.61,
+          "shows": 3749,
+          "goals": 0
+        },
+        "2026-11-01": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 6,
+          "goals": 0
+        },
+        "2026-11-02": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 18,
+          "goals": 0
+        },
+        "2026-11-03": {
+          "clicks": 4,
+          "spend": 151,
+          "shows": 648,
+          "goals": 0
+        },
+        "2026-11-04": {
+          "clicks": 28,
+          "spend": 591.73,
+          "shows": 8461,
+          "goals": 0
+        },
+        "2026-11-05": {
+          "clicks": 23,
+          "spend": 600,
+          "shows": 8622,
+          "goals": 0
+        },
+        "2026-11-06": {
+          "clicks": 17,
+          "spend": 501.7,
+          "shows": 6150,
+          "goals": 0
+        },
+        "2026-11-07": {
+          "clicks": 7,
+          "spend": 500,
+          "shows": 4037,
+          "goals": 4
+        },
+        "2026-11-08": {
+          "clicks": 8,
+          "spend": 455.57,
+          "shows": 3311,
+          "goals": 2
+        },
+        "2026-11-09": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 17,
+          "goals": 0
+        },
+        "2026-11-13": {
+          "clicks": 8,
+          "spend": 475.03,
+          "shows": 1732,
+          "goals": 1
+        },
+        "2026-11-14": {
+          "clicks": 7,
+          "spend": 500,
+          "shows": 2170,
+          "goals": 0
+        },
+        "2026-11-15": {
+          "clicks": 10,
+          "spend": 500,
+          "shows": 2127,
+          "goals": 4
+        },
+        "2026-11-16": {
+          "clicks": 8,
+          "spend": 524.97,
+          "shows": 2324,
+          "goals": 2
+        },
+        "2026-11-17": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 12,
+          "goals": 0
+        },
+        "2026-11-19": {
+          "clicks": 3,
+          "spend": 46.32,
+          "shows": 476,
+          "goals": 0
+        },
+        "2026-11-20": {
+          "clicks": 19,
+          "spend": 568.29,
+          "shows": 4580,
+          "goals": 0
+        },
+        "2026-11-21": {
+          "clicks": 15,
+          "spend": 600,
+          "shows": 6242,
+          "goals": 0
+        },
+        "2026-11-22": {
+          "clicks": 22,
+          "spend": 599.2,
+          "shows": 6145,
+          "goals": 0
+        },
+        "2026-11-23": {
+          "clicks": 1,
+          "spend": 186.19,
+          "shows": 2236,
+          "goals": 0
+        },
+        "2026-11-24": {
+          "clicks": 23,
+          "spend": 528.94,
+          "shows": 4981,
+          "goals": 0
+        },
+        "2026-11-25": {
+          "clicks": 17,
+          "spend": 598,
+          "shows": 7173,
+          "goals": 0
+        },
+        "2026-11-26": {
+          "clicks": 16,
+          "spend": 595.19,
+          "shows": 7756,
+          "goals": 0
+        },
+        "2026-11-27": {
+          "clicks": 5,
+          "spend": 277.87,
+          "shows": 3267,
+          "goals": 0
+        },
+        "2026-12-01": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 14,
+          "goals": 0
+        },
+        "2026-12-02": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 5,
+          "goals": 0
+        },
+        "2026-12-03": {
+          "clicks": 0,
+          "spend": 0,
+          "shows": 3,
+          "goals": 0
+        },
+        "2026-12-04": {
+          "clicks": 10,
+          "spend": 211.1,
+          "shows": 1955,
+          "goals": 1
+        },
+        "2026-12-05": {
+          "clicks": 16,
+          "spend": 556.52,
+          "shows": 5170,
+          "goals": 0
+        },
+        "2026-12-06": {
+          "clicks": 10,
+          "spend": 535.65,
+          "shows": 5166,
+          "goals": 0
+        },
+        "2026-12-07": {
+          "clicks": 12,
+          "spend": 531.55,
+          "shows": 5691,
+          "goals": 0
+        },
+        "2026-12-08": {
+          "clicks": 12,
+          "spend": 489.78,
+          "shows": 5227,
+          "goals": 0
+        },
+        "2026-12-09": {
+          "clicks": 8,
+          "spend": 386.55,
+          "shows": 4806,
+          "goals": 0
+        },
+        "2026-12-10": {
+          "clicks": 6,
+          "spend": 88.83,
+          "shows": 864,
+          "goals": 0
+        },
+        "2026-12-13": {
+          "clicks": 15,
+          "spend": 319.98,
+          "shows": 4473,
+          "goals": 0
+        },
+        "2026-12-14": {
+          "clicks": 14,
+          "spend": 409.75,
+          "shows": 6023,
+          "goals": 0
+        },
+        "2026-12-15": {
+          "clicks": 13,
+          "spend": 387.03,
+          "shows": 5094,
+          "goals": 0
+        },
+        "2026-12-16": {
+          "clicks": 11,
+          "spend": 464.87,
+          "shows": 5056,
+          "goals": 0
+        },
+        "2026-12-17": {
+          "clicks": 9,
+          "spend": 406.25,
+          "shows": 5387,
+          "goals": 0
+        },
+        "2026-12-18": {
+          "clicks": 1,
+          "spend": 12.11,
+          "shows": 145,
+          "goals": 0
+        },
+        "2026-12-21": {
+          "clicks": 8,
+          "spend": 303.49,
+          "shows": 4561,
+          "goals": 0
+        },
+        "2026-12-22": {
+          "clicks": 8,
+          "spend": 623.31,
+          "shows": 7247,
+          "goals": 1
+        },
+        "2026-12-23": {
+          "clicks": 13,
+          "spend": 546.9,
+          "shows": 6836,
+          "goals": 0
+        },
+        "2026-12-24": {
+          "clicks": 9,
+          "spend": 450.86,
+          "shows": 6293,
+          "goals": 0
+        },
+        "2026-12-25": {
+          "clicks": 1,
+          "spend": 75.44,
+          "shows": 1226,
+          "goals": 0
+        }
       }
     },
     {
@@ -618,7 +6053,7 @@
       "clientName": "Марина Владимировна — старый кабинет",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-12-25T10:38:52.775Z",
+      "lastSyncAt": "2026-12-25T18:24:17.925Z",
       "balanceTotal": 0,
       "balanceReal": 0,
       "balanceBonus": 0,
@@ -673,11 +6108,12 @@
         "2026-12-21": 2,
         "2026-12-22": 2,
         "2026-12-23": 6,
-        "2026-12-24": 2
+        "2026-12-24": 2,
+        "2026-12-25": 2
       },
       "msgDailyFrom": "2026-11-10",
       "groupName": "Гелиевые шары Киров",
-      "groupMembers": 6267,
+      "groupMembers": 6268,
       "campaignsCount": 10,
       "clicks7": [
         {
@@ -1223,15 +6659,15 @@
       "extId": 28475752,
       "name": "Рыбины СПб",
       "clientName": "Рыбины",
-      "status": "error",
-      "statusNote": "fetch failed",
-      "lastSyncAt": "2026-12-25T10:39:03.270Z",
-      "balanceTotal": null,
-      "balanceReal": null,
-      "balanceBonus": null,
-      "spendYesterday": null,
-      "spendDayBefore": null,
-      "spendMonth": null,
+      "status": "ok",
+      "statusNote": null,
+      "lastSyncAt": "2026-12-25T18:24:21.547Z",
+      "balanceTotal": 13765.85,
+      "balanceReal": 4382.93,
+      "balanceBonus": 9382.92,
+      "spendYesterday": 2300,
+      "spendDayBefore": 2300,
+      "spendMonth": 38927.04,
       "messagesYesterday": 39,
       "messagesMonth": 875,
       "messagesSource": "group",
@@ -1281,17 +6717,262 @@
         "2026-12-22": 29,
         "2026-12-23": 36,
         "2026-12-24": 39,
-        "2026-12-25": 12
+        "2026-12-25": 28
       },
       "msgDailyFrom": "2026-11-10",
       "groupName": "Красная рыба и икра. Спб. Доставка от \"Рыбины\"",
-      "groupMembers": 54925,
-      "campaignsCount": null,
-      "clicks7": [],
+      "groupMembers": 54930,
+      "campaignsCount": 18,
+      "clicks7": [
+        {
+          "date": "2026-12-19",
+          "clicks": 196,
+          "spend": 1500,
+          "cpc": 7.653061224489796,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-20",
+          "clicks": 302,
+          "spend": 1800,
+          "cpc": 5.960264900662252,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-21",
+          "clicks": 263,
+          "spend": 2285.83,
+          "cpc": 8.691368821292775,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-22",
+          "clicks": 316,
+          "spend": 2300,
+          "cpc": 7.2784810126582276,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-23",
+          "clicks": 321,
+          "spend": 2300,
+          "cpc": 7.165109034267913,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-24",
+          "clicks": 232,
+          "spend": 2300,
+          "cpc": 9.913793103448276,
+          "isToday": false
+        },
+        {
+          "date": "2026-12-25",
+          "clicks": 167,
+          "spend": 2055.56,
+          "cpc": 12.30874251497006,
+          "isToday": true
+        }
+      ],
       "clicks7Total": {
-        "clicks": 0,
-        "spend": 0,
-        "cpc": null
+        "clicks": 1797,
+        "spend": 14541.39,
+        "cpc": 8.0920367278798
+      },
+      "dailyFrom": "2026-06-25",
+      "daily": {
+        "2026-11-24": {
+          "clicks": 14,
+          "spend": 236.67,
+          "shows": 2342,
+          "goals": 0
+        },
+        "2026-11-25": {
+          "clicks": 33,
+          "spend": 600,
+          "shows": 8424,
+          "goals": 4
+        },
+        "2026-11-26": {
+          "clicks": 41,
+          "spend": 600,
+          "shows": 5741,
+          "goals": 5
+        },
+        "2026-11-27": {
+          "clicks": 74,
+          "spend": 952.43,
+          "shows": 7896,
+          "goals": 11
+        },
+        "2026-11-28": {
+          "clicks": 81,
+          "spend": 1000,
+          "shows": 9342,
+          "goals": 10
+        },
+        "2026-11-29": {
+          "clicks": 97,
+          "spend": 1000,
+          "shows": 10684,
+          "goals": 11
+        },
+        "2026-11-30": {
+          "clicks": 85,
+          "spend": 1000,
+          "shows": 10171,
+          "goals": 12
+        },
+        "2026-12-01": {
+          "clicks": 100,
+          "spend": 1000,
+          "shows": 11482,
+          "goals": 12
+        },
+        "2026-12-02": {
+          "clicks": 122,
+          "spend": 987.05,
+          "shows": 10566,
+          "goals": 10
+        },
+        "2026-12-03": {
+          "clicks": 113,
+          "spend": 1000,
+          "shows": 10745,
+          "goals": 12
+        },
+        "2026-12-04": {
+          "clicks": 95,
+          "spend": 1000,
+          "shows": 10732,
+          "goals": 13
+        },
+        "2026-12-05": {
+          "clicks": 101,
+          "spend": 1000,
+          "shows": 10242,
+          "goals": 13
+        },
+        "2026-12-06": {
+          "clicks": 94,
+          "spend": 1000,
+          "shows": 10682,
+          "goals": 13
+        },
+        "2026-12-07": {
+          "clicks": 107,
+          "spend": 1000,
+          "shows": 10061,
+          "goals": 16
+        },
+        "2026-12-08": {
+          "clicks": 113,
+          "spend": 1164.99,
+          "shows": 13019,
+          "goals": 11
+        },
+        "2026-12-09": {
+          "clicks": 108,
+          "spend": 1300,
+          "shows": 18638,
+          "goals": 8
+        },
+        "2026-12-10": {
+          "clicks": 90,
+          "spend": 1300,
+          "shows": 14891,
+          "goals": 5
+        },
+        "2026-12-11": {
+          "clicks": 111,
+          "spend": 1300,
+          "shows": 16238,
+          "goals": 11
+        },
+        "2026-12-12": {
+          "clicks": 119,
+          "spend": 1300,
+          "shows": 17960,
+          "goals": 15
+        },
+        "2026-12-13": {
+          "clicks": 104,
+          "spend": 1300,
+          "shows": 19008,
+          "goals": 7
+        },
+        "2026-12-14": {
+          "clicks": 136,
+          "spend": 1383.2,
+          "shows": 14323,
+          "goals": 18
+        },
+        "2026-12-15": {
+          "clicks": 101,
+          "spend": 1200,
+          "shows": 8459,
+          "goals": 13
+        },
+        "2026-12-16": {
+          "clicks": 100,
+          "spend": 1200,
+          "shows": 7519,
+          "goals": 3
+        },
+        "2026-12-17": {
+          "clicks": 120,
+          "spend": 1353.54,
+          "shows": 9997,
+          "goals": 13
+        },
+        "2026-12-18": {
+          "clicks": 190,
+          "spend": 1500,
+          "shows": 15075,
+          "goals": 14
+        },
+        "2026-12-19": {
+          "clicks": 196,
+          "spend": 1500,
+          "shows": 15469,
+          "goals": 22
+        },
+        "2026-12-20": {
+          "clicks": 302,
+          "spend": 1800,
+          "shows": 20276,
+          "goals": 24
+        },
+        "2026-12-21": {
+          "clicks": 263,
+          "spend": 2285.83,
+          "shows": 22765,
+          "goals": 20
+        },
+        "2026-12-22": {
+          "clicks": 316,
+          "spend": 2300,
+          "shows": 26240,
+          "goals": 15
+        },
+        "2026-12-23": {
+          "clicks": 321,
+          "spend": 2300,
+          "shows": 23607,
+          "goals": 26
+        },
+        "2026-12-24": {
+          "clicks": 232,
+          "spend": 2300,
+          "shows": 19630,
+          "goals": 22
+        },
+        "2026-12-25": {
+          "clicks": 167,
+          "spend": 2055.56,
+          "shows": 12236,
+          "goals": 19
+        }
       }
     },
     {
@@ -1355,11 +7036,12 @@
         "2026-12-21": 4,
         "2026-12-22": 5,
         "2026-12-23": 9,
-        "2026-12-24": 7
+        "2026-12-24": 7,
+        "2026-12-25": 3
       },
       "msgDailyFrom": "2026-11-10",
       "groupName": "Дом праздника | Воздушные шары, подарки Мурманск",
-      "groupMembers": 6910,
+      "groupMembers": 6909,
       "campaignsCount": null,
       "clicks7": [],
       "clicks7Total": {
