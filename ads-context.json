@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T08:02:56.791Z",
+ "generatedAt": "2026-12-28T20:34:28.708Z",
  "cabinets": {
   "15545622": {
    "name": "Твои шарики",
@@ -39,7 +39,7 @@
   "15957290": {
    "name": "Геннадий Шаров",
    "clientName": "Геннадий Шаров",
-   "balance": 0,
+   "balance": 1978.36,
    "userName": "vkads_205397140@vk",
    "plans": [
     {
@@ -86,7 +86,7 @@
   "16019221": {
    "name": "Веселая Затея Ижевск",
    "clientName": "Варвара Бякова",
-   "balance": 1034.07,
+   "balance": 1448.83,
    "userName": "vkads_274338778@vk@2849265",
    "plans": [
     {
@@ -126,7 +126,7 @@
     "basedOnBanners": 11
    },
    "limits": {
-    "maxActiveBanners": 342,
+    "maxActiveBanners": 348,
     "activeBanners": 2
    }
   },
@@ -243,43 +243,10 @@
   "28475752": {
    "name": "Рыбины СПб",
    "clientName": "Рыбины",
-   "balance": 8284.14,
+   "balance": 7803.82,
    "userName": "vkads_371263571@vk@10150484",
-   "plans": [
-    {
-     "id": 15422835,
-     "name": "сообщения фото",
-     "status": "active"
-    },
-    {
-     "id": 15869536,
-     "name": "сообщения авто",
-     "status": "active"
-    }
-   ],
-   "groups": [
-    {
-     "id": 123928055,
-     "name": "подписчики + интерес",
-     "status": "active",
-     "planId": 15422835,
-     "packageId": 3127
-    },
-    {
-     "id": 125163693,
-     "name": "подписчики + интерес",
-     "status": "active",
-     "planId": 15869536,
-     "packageId": 3127
-    },
-    {
-     "id": 173694987,
-     "name": "Тетс подписчики + интерес",
-     "status": "active",
-     "planId": 15422835,
-     "packageId": 3127
-    }
-   ],
+   "plans": [],
+   "groups": [],
    "defaults": {
     "iconId": 98477739,
     "urlId": 135891532,
@@ -291,13 +258,13 @@
    },
    "limits": {
     "maxActiveBanners": 366,
-    "activeBanners": 22
+    "activeBanners": 0
    }
   },
   "28571374": {
    "name": "Адамович помор",
    "clientName": "Адамович",
-   "balance": 174.24,
+   "balance": 0,
    "userName": "c162da0164@agency_client",
    "plans": [
     {
