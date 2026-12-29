@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:31:10.098Z",
+  "generatedAt": "2026-12-29T19:46:48.522Z",
   "today": "2026-12-29",
   "yesterday": "2026-12-28",
   "dayBefore": "2026-12-27",
@@ -10,9 +10,9 @@
       "clientName": "Варвара Бякова",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-12-29T11:30:37.932Z",
-      "balanceTotal": 1152.33,
-      "balanceReal": 1152.33,
+      "lastSyncAt": "2026-12-29T19:46:20.381Z",
+      "balanceTotal": 1683.47,
+      "balanceReal": 1683.47,
       "balanceBonus": 0,
       "spendYesterday": 602.32,
       "spendDayBefore": 610.53,
@@ -66,7 +66,7 @@
         "2026-12-26": 1,
         "2026-12-27": 5,
         "2026-12-28": 6,
-        "2026-12-29": 3
+        "2026-12-29": 6
       },
       "msgDailyFrom": "2026-11-14",
       "groupName": "«Веселая Затея» Воздушные шары Ижевск",
@@ -117,16 +117,16 @@
         },
         {
           "date": "2026-12-29",
-          "clicks": 6,
-          "spend": 288.99,
-          "cpc": 48.165,
+          "clicks": 9,
+          "spend": 578.43,
+          "cpc": 64.27000000000001,
           "isToday": true
         }
       ],
       "clicks7Total": {
-        "clicks": 65,
-        "spend": 3913.93,
-        "cpc": 60.2143076923077
+        "clicks": 68,
+        "spend": 4203.37,
+        "cpc": 61.81426470588235
       },
       "dailyFrom": "2026-06-29",
       "daily": {
@@ -1145,9 +1145,9 @@
           "goals": 6
         },
         "2026-12-29": {
-          "clicks": 6,
-          "spend": 288.99,
-          "shows": 3262,
+          "clicks": 9,
+          "spend": 578.43,
+          "shows": 6678,
           "goals": 3
         }
       }
@@ -1158,7 +1158,7 @@
       "clientName": "Андрей Мельников",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-12-29T11:30:41.218Z",
+      "lastSyncAt": "2026-12-29T19:46:23.507Z",
       "balanceTotal": 274.15,
       "balanceReal": 0,
       "balanceBonus": 274.15,
@@ -1454,7 +1454,7 @@
       "clientName": "В. Шаров",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-12-29T11:30:46.207Z",
+      "lastSyncAt": "2026-12-29T19:46:27.317Z",
       "balanceTotal": 0,
       "balanceReal": 0,
       "balanceBonus": 0,
@@ -1510,7 +1510,7 @@
       },
       "msgDailyFrom": "2026-11-14",
       "groupName": "Гелиевые шарики Нижний Новгород",
-      "groupMembers": 13787,
+      "groupMembers": 13786,
       "campaignsCount": 30,
       "clicks7": [
         {
@@ -2526,7 +2526,7 @@
       "clientName": "В. Шаров",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-12-29T11:30:50.909Z",
+      "lastSyncAt": "2026-12-29T19:46:30.643Z",
       "balanceTotal": 1238.97,
       "balanceReal": 1100.23,
       "balanceBonus": 138.74,
@@ -3395,7 +3395,7 @@
       "clientName": "Адамович",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-12-29T11:30:53.900Z",
+      "lastSyncAt": "2026-12-29T19:46:33.657Z",
       "balanceTotal": 0,
       "balanceReal": 0,
       "balanceBonus": 0,
@@ -3451,11 +3451,11 @@
         "2026-12-26": 6,
         "2026-12-27": 1,
         "2026-12-28": 6,
-        "2026-12-29": 3
+        "2026-12-29": 4
       },
       "msgDailyFrom": "2026-11-14",
       "groupName": "Воздушные и гелиевые шары Архангельск. Доставка",
-      "groupMembers": 6763,
+      "groupMembers": 6764,
       "campaignsCount": 20,
       "clicks7": [
         {
@@ -4411,7 +4411,7 @@
         "2026-12-26": 2,
         "2026-12-27": 1,
         "2026-12-28": 4,
-        "2026-12-29": 2
+        "2026-12-29": 3
       },
       "msgDailyFrom": "2026-11-14",
       "groupName": "Доставка воздушных и гелиевых шаров Архангельск",
@@ -4486,7 +4486,7 @@
         "2026-12-26": 8,
         "2026-12-27": 11,
         "2026-12-28": 5,
-        "2026-12-29": 2
+        "2026-12-29": 3
       },
       "msgDailyFrom": "2026-11-14",
       "groupName": "Воздух Пермь. Воздушные шары. Доставка",
@@ -4505,7 +4505,7 @@
       "clientName": "Праздник Сказка — Пантюшкина",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-12-29T11:30:57.086Z",
+      "lastSyncAt": "2026-12-29T19:46:37.256Z",
       "balanceTotal": 0,
       "balanceReal": 0,
       "balanceBonus": 0,
@@ -4561,7 +4561,7 @@
         "2026-12-26": 2,
         "2026-12-27": 4,
         "2026-12-28": 5,
-        "2026-12-29": 2
+        "2026-12-29": 3
       },
       "msgDailyFrom": "2026-11-14",
       "groupName": "«Праздник-сказка». Воздушные шары. Миасс",
@@ -5101,9 +5101,9 @@
       "clientName": "Геннадий Шаров",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-12-29T11:31:00.690Z",
-      "balanceTotal": 1802.28,
-      "balanceReal": 1802.28,
+      "lastSyncAt": "2026-12-29T19:46:40.556Z",
+      "balanceTotal": 1544.94,
+      "balanceReal": 1544.94,
       "balanceBonus": 0,
       "spendYesterday": 38.91,
       "spendDayBefore": 0,
@@ -5156,11 +5156,11 @@
         "2026-12-26": 6,
         "2026-12-27": 3,
         "2026-12-28": 2,
-        "2026-12-29": 2
+        "2026-12-29": 5
       },
       "msgDailyFrom": "2026-11-14",
       "groupName": "Воздушные шары гелиевые Тамбов ПроШары",
-      "groupMembers": 5021,
+      "groupMembers": 5022,
       "campaignsCount": 27,
       "clicks7": [
         {
@@ -5207,16 +5207,16 @@
         },
         {
           "date": "2026-12-29",
-          "clicks": 7,
-          "spend": 158.23,
-          "cpc": 22.604285714285712,
+          "clicks": 15,
+          "spend": 416.11,
+          "cpc": 27.740666666666666,
           "isToday": true
         }
       ],
       "clicks7Total": {
-        "clicks": 34,
-        "spend": 1270.34,
-        "cpc": 37.36294117647059
+        "clicks": 42,
+        "spend": 1528.22,
+        "cpc": 36.386190476190485
       },
       "dailyFrom": "2026-06-29",
       "daily": {
@@ -6001,10 +6001,10 @@
           "goals": 0
         },
         "2026-12-29": {
-          "clicks": 7,
-          "spend": 158.23,
-          "shows": 4355,
-          "goals": 0
+          "clicks": 15,
+          "spend": 416.11,
+          "shows": 8264,
+          "goals": 1
         }
       }
     },
@@ -6014,7 +6014,7 @@
       "clientName": "Марина Владимировна — старый кабинет",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-12-29T11:31:05.926Z",
+      "lastSyncAt": "2026-12-29T19:46:45.146Z",
       "balanceTotal": 0,
       "balanceReal": 0,
       "balanceBonus": 0,
@@ -6070,7 +6070,7 @@
         "2026-12-26": 2,
         "2026-12-27": 2,
         "2026-12-28": 4,
-        "2026-12-29": 4
+        "2026-12-29": 5
       },
       "msgDailyFrom": "2026-11-14",
       "groupName": "Гелиевые шары Киров",
@@ -6610,7 +6610,7 @@
       "clientName": "Рыбины",
       "status": "ok",
       "statusNote": null,
-      "lastSyncAt": "2026-12-29T11:31:10.098Z",
+      "lastSyncAt": "2026-12-29T19:46:48.522Z",
       "balanceTotal": 7803.82,
       "balanceReal": 1401.91,
       "balanceBonus": 6401.91,
@@ -6666,11 +6666,11 @@
         "2026-12-26": 34,
         "2026-12-27": 41,
         "2026-12-28": 36,
-        "2026-12-29": 4
+        "2026-12-29": 12
       },
       "msgDailyFrom": "2026-11-14",
       "groupName": "Красная рыба и икра. Спб. Доставка от \"Рыбины\"",
-      "groupMembers": 54960,
+      "groupMembers": 54963,
       "campaignsCount": 18,
       "clicks7": [
         {
@@ -7004,11 +7004,11 @@
         "2026-12-26": 4,
         "2026-12-27": 5,
         "2026-12-28": 5,
-        "2026-12-29": 2
+        "2026-12-29": 3
       },
       "msgDailyFrom": "2026-11-14",
       "groupName": "Дом праздника | Воздушные шары, подарки Мурманск",
-      "groupMembers": 6931,
+      "groupMembers": 6937,
       "campaignsCount": null,
       "clicks7": [],
       "clicks7Total": {
